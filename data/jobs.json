@@ -1,38 +1,54 @@
 {
-  "generated_at": "2026-12-04T05:59:58.636580+00:00",
-  "count": 2,
+  "generated_at": "2026-12-04T14:57:13.034209+00:00",
+  "count": 3,
   "jobs": [
     {
-      "id": "4498272803",
-      "title": "Cyber Security Analyst Intern",
-      "company": "TalentConnect",
+      "id": "4497519884",
+      "title": "Cyber Security Analyst Intern – Ethical Hacking, VAPT, SOC & Network Security",
+      "company": "College KakshA",
       "location": "India",
-      "posted": "2 hours ago",
+      "posted": "1 hour ago",
       "posted_date": "2026-12-04",
-      "url": "https://www.linkedin.com/jobs/view/4498272803/",
-      "hours_ago": 2,
-      "applicants": "47 applicants",
-      "seniority": "Entry level",
-      "description": "CYBERSECURITY ANALYST INTERN Company: JobSPhere Location: Remote Employment Type: Full-Time Compensation: Performance-Based, up to ₹25,000/- ABOUT THE COMPANY JobSPhere focuses on connecting skilled professionals with career opportunities while supporting technology, innovation, and digital security through industry-focused solutions. ABOUT THE ROLE JobSPhere is looking for a responsible and analytical Cyber Security Analyst to help protect digital systems, identify security weaknesses, and reduce potential cyber risks. The selected candidate will support security monitoring, vulnerability assessments, threat analysis, and the implementation of security best practices. KEY RESPONSIBILITIES Monitor systems and identify potential security threats. Perform vulnerability assessments and security checks. Analyze security incidents and document findings. Identify risks in networks, applications, and systems. Assist in implementing security measures and protocols. Research emerging cyber threats and security trends. Prepare security reports and maintain documentation. Recommend improvements to strengthen system security. Support security audits and compliance activities. ELIGIBILITY Bachelor's degree in Cybersecurity, Computer Science, IT, or a related field. Freshers and experienced candidates are welcome. Basic understanding of cybersecurity and network security. Interest in ethical hacking and information security. Ability to learn and adapt to new security technologies. REQUIRED SKILLS Knowledge of networking fundamentals and protocols. Understanding of operating systems, especially Linux and Windows. Familiarity with cybersecurity tools and techniques. Basic knowledge of vulnerability assessment. Awareness of common cyber threats and attacks. Strong analytical and problem-solving skills. Good communication and teamwork abilities. PERKS & BENEFITS Performance-based compensation up to ₹25,000/-. Opportunity to work on practical cybersecurity projects. Professional development and career growth. Exposure to security tools and technologies. Collaborative and supportive work environment. Recognition for outstanding contributions. EQUAL OPPORTUNITY JobSPhere promotes an inclusive and supportive workplace. We welcome candidates from diverse backgrounds who are passionate about cybersecurity, technology, and protecting digital environments. Ready to protect the digital world? Join JobSPhere and build a safer cyberspace!",
+      "url": "https://www.linkedin.com/jobs/view/4497519884/",
+      "hours_ago": 1,
+      "applicants": "Be among the first 25 applicants",
+      "seniority": "Internship",
+      "description": "Cyber Security Analyst Intern – Ethical Hacking, VAPT, SOC & Network Security Internship Opening 09 About the Internship Step into the world of cybersecurity and explore how digital systems are protected against potential threats. CollegeKaksha offers an opportunity to understand security fundamentals, network protection and vulnerability assessment through guided learning and authorized practical exercises. Key Responsibilities Explore cybersecurity concepts and security practices. Understand network security fundamentals. Study vulnerability assessment and penetration testing (VAPT). Learn the basics of Security Operations Centre (SOC) workflows. Explore security monitoring and threat identification. Document security observations and findings. Required Skills Interest in cybersecurity and ethical hacking. Basic understanding of computer networks. Familiarity with Linux is beneficial. Logical thinking and attention to detail. Willingness to learn security tools and concepts. What You Will Gain Exposure to cybersecurity fundamentals. Understanding of VAPT methodologies. Introduction to SOC operations. Practical security learning assignments. Internship Details Organization: CollegeKaksha Domain: Cyber Security Work Schedule: Flexible Timing Last Date to Apply: 15 December 2026",
       "emails": [],
       "work_mode": "On-site / not stated",
-      "found_at": "2026-12-04T05:59:58.636580+00:00"
+      "found_at": "2026-12-04T14:57:13.034209+00:00"
     },
     {
-      "id": "4497371908",
+      "id": "4497531305",
       "title": "cyber security intern",
       "company": "ThinkNovaa",
       "location": "India",
-      "posted": "2 hours ago",
+      "posted": "1 hour ago",
       "posted_date": "2026-12-04",
-      "url": "https://www.linkedin.com/jobs/view/4497371908/",
-      "hours_ago": 2,
-      "applicants": "33 applicants",
+      "url": "https://www.linkedin.com/jobs/view/4497531305/",
+      "hours_ago": 1,
+      "applicants": "Be among the first 25 applicants",
       "seniority": "Internship",
       "description": "Thinknova is hiring for Cybersecurity Intern Duration: 3 months Stipend: Up to ₹10,000 (performance-based) Type: Paid, remote internship About the Company Thinknova is offering a structured remote internship for freshers who want to begin a career in cybersecurity. The internship provides practical exposure to identifying security risks, reviewing security controls, and supporting the protection of systems, networks, and data. Responsibilities Assist in identifying and documenting potential security vulnerabilities in authorized systems and testing environments. Review security logs and alerts to help identify suspicious activity. Support vulnerability assessments and track remediation activities under supervision. Assist in reviewing access permissions, system configurations, and basic security controls. Research common threats, vulnerabilities, and preventive measures. Support the preparation of security reports, incident documentation, and awareness materials. Follow confidentiality requirements and conduct security testing only within approved scope. Work collaboratively with remote team members and complete assigned deliverables on time. Requirements Suitable for freshers with an interest in cybersecurity, information security, networking, or a related area. Strong analytical thinking, problem-solving ability, attention to detail, and willingness to learn. Basic understanding of networking, operating systems, and information security concepts. Familiarity with Linux, Windows security, and common web vulnerabilities is beneficial. Basic knowledge of tools such as Wireshark or Nmap, or scripting with Python or Bash, is beneficial. A responsible approach to handling sensitive information and following authorized testing procedures. Good written and verbal communication skills. Ability to work independently in a remote environment while managing deadlines responsibly. This is a paid, remote internship with a duration of 3 months and a performance-based stipend of up to ₹10,000 .",
       "emails": [],
       "work_mode": "On-site / not stated",
-      "found_at": "2026-12-04T05:59:58.636580+00:00"
+      "found_at": "2026-12-04T14:57:13.034209+00:00"
+    },
+    {
+      "id": "4496102025",
+      "title": "Security Engineer",
+      "company": "Irth Labs",
+      "location": "India",
+      "posted": "4 hours ago",
+      "posted_date": "2026-12-04",
+      "url": "https://www.linkedin.com/jobs/view/4496102025/",
+      "hours_ago": 4,
+      "applicants": "29 applicants",
+      "seniority": "Entry level",
+      "description": "About the role You will do the security side of the Full Cleanup: find what is exposed in a client's app, write and test the fixes, and take them live with the client. About Irth Labs Irth Labs is an AI security company founded in November 2026. Our product, Caelo, is a local security scanner for apps built with AI tools. It finds exposed API keys, secrets shipped in the browser bundle, open Firebase and Supabase rules and committed .env files. It reads files only, uploads nothing, redacts the secret values it finds, runs as a CLI and as an MCP server, and is published in the official MCP Registry. For companies, Irth Labs runs a Full Cleanup: security fixes for their app, and a cleanup of the internal documents their AI assistants read. We start from a read-only copy, write and test every fix, and take it live with the client on a short call. The client does not write code. The companies we work for are B2B businesses in the US, UK and EU, roughly 20 to 500 people, with a product built with AI tools, real customers, and internal documents that tools like Copilot, Gemini and Glean read from. Irth Labs grew out of open-source work: 30 merged pull requests across 16 organisations, including the UK AI Security Institute's inspect_evals, TruLens, Pydantic and EleutherAI's lm-evaluation-harness. Almost every one fixed a score or a cost that was wrong while nothing crashed. That habit, finding what fails quietly, is the work. Irth Labs is at the very start. You would be one of the first people to join and you would work directly with the founder. What you will do Review client apps built with AI tools from a read-only copy: exposed API keys, secrets in the browser bundle, open Firebase and Supabase rules, committed .env files, weak Content-Security-Policy, open CORS, missing rate limiting, XSS and SSRF. Write and test every fix yourself, then take it live with the client on a short call. The client does not write code. Improve Caelo's detection rules based on what you find in real apps. Write clear reports of what was found, what was fixed and how it was tested. What you bring Hands-on application security experience: code review, secret scanning, web security headers, access rules for hosted databases. Ability to write fixes in the stacks AI tools produce, such as Next.js, Node, Python, Firebase and Supabase. Care with client data and with changes to live systems. How you are paid This is a full-time salaried role. Where you work Fully remote. You can work from anywhere, and we will agree working hours that overlap with the founder and with clients in the US, UK and EU. Our commitment to inclusion Irth Labs is an equal opportunity employer. We welcome applications from people of every gender, caste, religion, ethnicity, nationality, age, disability status, sexual orientation and background, including people returning after a career break and people without a traditional degree. We judge applications on the work. If you need an adjustment at any stage ",
+      "emails": [],
+      "work_mode": "Remote",
+      "found_at": "2026-12-04T14:57:13.034209+00:00"
     }
   ]
 }
