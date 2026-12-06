@@ -1,72 +1,22 @@
 {
-  "generated_at": "2026-12-05T22:20:39.943535+00:00",
-  "count": 4,
+  "generated_at": "2026-12-06T03:59:30.190463+00:00",
+  "count": 1,
   "jobs": [
     {
-      "id": "4497762397",
-      "title": "Cyber Security Intern | Entry-Level | Freshers Welcome",
-      "company": "MediNex Workforce",
-      "location": "India",
-      "posted": "3 hours ago",
-      "posted_date": "2026-12-05",
-      "url": "https://www.linkedin.com/jobs/view/4497762397/",
-      "hours_ago": 3,
-      "applicants": "29 applicants",
-      "seniority": "Internship",
-      "description": "Cyber Security Intern | Entry-Level | Freshers Welcome Position: Cyber Security Intern Medinex Workforce is offering a full-time remote internship opportunity for students, fresh graduates, and aspiring technology professionals interested in information security, network protection, and cyber security operations. Key Skills: - Cyber security fundamentals - Network security basics - Information security - Vulnerability awareness - Security monitoring - Linux fundamentals - Incident response basics Responsibilities: - Assist with basic security assessments and documentation. - Support the monitoring of security alerts under guidance. - Help identify common security risks and vulnerabilities. - Assist with reviewing access controls and security procedures. - Maintain records of security-related activities. - Research current cyber security threats and best practices. - Support the preparation of security reports and awareness materials. - Follow authorized and responsible security practices. Who Can Apply? - Students, fresh graduates, and entry-level candidates. - Candidates from Cyber Security, Computer Science, IT, or related fields. - Basic understanding of networks, operating systems, and security concepts. - Academic, personal, or security-related projects are welcome. - Good analytical and problem-solving skills. - Willingness to learn and work remotely. Internship Benefits: - Internship certificate upon successful completion. - Letter of Recommendation based on performance and eligibility. - Practical exposure to cyber security activities. - Guidance and project-based learning. Internship Details: Employment Type: Full-time Internship Workplace: Remote Location: India Duration: 1 Month Stipend: ₹16,500 for the internship period Application Deadline: 20 December 2026 About Medinex Workforce: Medinex Workforce is a staffing and recruitment support company helping organizations connect with skilled and reliable talent across India. The company supports hiring across IT, healthcare, analytics, finance, customer support, and operations. #Hiring #CyberSecurity #InformationSecurity #NetworkSecurity #SecurityInternship #ITJobs #Freshers #RemoteInternship #IndiaJobs",
-      "emails": [],
-      "work_mode": "On-site / not stated",
-      "found_at": "2026-12-05T22:20:39.943535+00:00"
-    },
-    {
-      "id": "4498903949",
-      "title": "Cyber Security Analyst Intern",
-      "company": "TalentConnect",
-      "location": "India",
+      "id": "4498932578",
+      "title": "Cyber Security Internship in Surat, Mehsana, Ahmedabad",
+      "company": "Maxgen technologies Pvt. Ltd.",
+      "location": "Ahmedabad, Gujarat, India",
       "posted": "4 hours ago",
-      "posted_date": "2026-12-05",
-      "url": "https://www.linkedin.com/jobs/view/4498903949/",
-      "hours_ago": 4,
-      "applicants": "33 applicants",
-      "seniority": "Entry level",
-      "description": "CYBERSECURITY ANALYST INTERN Company: JobSPhere Location: Remote Employment Type: Full-Time Compensation: Performance-Based, up to ₹25,000/- ABOUT THE COMPANY JobSPhere focuses on connecting skilled professionals with career opportunities while supporting technology, innovation, and digital security through industry-focused solutions. ABOUT THE ROLE JobSPhere is looking for a responsible and analytical Cyber Security Analyst to help protect digital systems, identify security weaknesses, and reduce potential cyber risks. The selected candidate will support security monitoring, vulnerability assessments, threat analysis, and the implementation of security best practices. KEY RESPONSIBILITIES Monitor systems and identify potential security threats. Perform vulnerability assessments and security checks. Analyze security incidents and document findings. Identify risks in networks, applications, and systems. Assist in implementing security measures and protocols. Research emerging cyber threats and security trends. Prepare security reports and maintain documentation. Recommend improvements to strengthen system security. Support security audits and compliance activities. ELIGIBILITY Bachelor's degree in Cybersecurity, Computer Science, IT, or a related field. Freshers and experienced candidates are welcome. Basic understanding of cybersecurity and network security. Interest in ethical hacking and information security. Ability to learn and adapt to new security technologies. REQUIRED SKILLS Knowledge of networking fundamentals and protocols. Understanding of operating systems, especially Linux and Windows. Familiarity with cybersecurity tools and techniques. Basic knowledge of vulnerability assessment. Awareness of common cyber threats and attacks. Strong analytical and problem-solving skills. Good communication and teamwork abilities. PERKS & BENEFITS Performance-based compensation up to ₹25,000/-. Opportunity to work on practical cybersecurity projects. Professional development and career growth. Exposure to security tools and technologies. Collaborative and supportive work environment. Recognition for outstanding contributions. EQUAL OPPORTUNITY JobSPhere promotes an inclusive and supportive workplace. We welcome candidates from diverse backgrounds who are passionate about cybersecurity, technology, and protecting digital environments. Ready to protect the digital world? Join JobSPhere and build a safer cyberspace!",
-      "emails": [],
-      "work_mode": "On-site / not stated",
-      "found_at": "2026-12-05T22:20:39.943535+00:00"
-    },
-    {
-      "id": "4497750483",
-      "title": "Product Security Engineer – SCA, SBOM & Threat Modelling/Experience: 5–15 years",
-      "company": "SUVIKSAN TECHNOLOGIES PRIVATE LIMITED",
-      "location": "Greater Bengaluru Area",
-      "posted": "4 hours ago",
-      "posted_date": "2026-12-05",
-      "url": "https://www.linkedin.com/jobs/view/4497750483/",
+      "posted_date": "2026-12-06",
+      "url": "https://www.linkedin.com/jobs/view/4498932578/",
       "hours_ago": 4,
       "applicants": "Be among the first 25 applicants",
-      "seniority": "Entry level",
-      "description": "Suviksan Technologies is looking for hands-on cybersecurity professionals with strong experience in Software Composition Analysis (SCA), Software Bill of Materials (SBOM) and software supply-chain security. Join our Product Security Engineering team and help development teams build secure and resilient products. Key responsibilities · Configure and operate Black Duck, Mend, JFrog Xray, GitHub Advanced Security, SonarQube or equivalent SCA tools; onboard repositories and applications. · Analyse source code, build artefacts, binaries, containers and packages where supported; identify vulnerable direct and transitive dependencies and licensing risks. · Configure scanning policies and vulnerability thresholds; evaluate tool coverage, detection accuracy and SBOM capabilities through PoCs. · Generate and validate source, build and release SBOMs in CycloneDX and SPDX formats. · Maintain component inventories, SBOM storage, version traceability and continuous monitoring of released components. · Triage vulnerabilities by severity, exploitability, reachability, exposure and business impact; investigate false positives and applicability. · Guide developers on secure dependency versions, alternative libraries and mitigation controls; support SAST and secure code review. · Facilitate Threat Modelling workshops and create or review architecture diagrams, DFDs and call flows. · Identify threats manually using STRIDE and Threat Libraries; apply MITRE ATT&CK and ATT&CK for ICS where relevant. · Translate threats into security requirements, mitigation controls, acceptance criteria and testing use cases. Good-to-have skills · Automated SCA scanning and SBOM generation through CI/CD pipelines. · DAST and penetration testing; OT, IoT, embedded and cloud security. · Secure SDLC, DevSecOps and Cyber Resilience Act (CRA) compliance. Apply now Work on international cybersecurity engagements and collaborate with experienced security professionals. Share your updated CV through LinkedIn direct message AND/OR email to HR@SUVIKSAN.COM Visit www.suviksan.com. #Hiring #CyberSecurity #ProductSecurity #SCA #SBOM #BlackDuck #ThreatModeling #SAST #CycloneDX #SPDX #SuviksanTechnologies",
-      "emails": [
-        "HR@SUVIKSAN.COM"
-      ],
-      "work_mode": "On-site / not stated",
-      "found_at": "2026-12-05T22:20:39.943535+00:00"
-    },
-    {
-      "id": "4497767035",
-      "title": "Cyber Security Analyst",
-      "company": "JobSPhere",
-      "location": "India",
-      "posted": "5 hours ago",
-      "posted_date": "2026-12-05",
-      "url": "https://www.linkedin.com/jobs/view/4497767035/",
-      "hours_ago": 5,
-      "applicants": "42 applicants",
-      "seniority": "Entry level",
-      "description": "Cyber Security Analyst Company: JobSPhere Location: Remote Employment Type: Full-Time Compensation: Performance-Based, up to ₹25,000/- About the Company JobSPhere is a technology-driven organization focused on delivering innovative IT solutions and helping businesses strengthen their digital infrastructure. We believe in leveraging modern technologies to create secure, reliable, and efficient digital environments. About the Role We are looking for a passionate and detail-oriented Cyber Security Intern who is interested in protecting digital systems and identifying potential security vulnerabilities. In this role, you will gain hands-on experience in security monitoring, vulnerability analysis, threat detection, and cybersecurity best practices while working on practical projects. Key Responsibilities 🔐 Monitor networks, systems, and applications for potential security threats. Identify vulnerabilities and assist with security assessments. Analyze suspicious activities and potential security incidents. Perform basic security testing under guidance. Research emerging cyber threats, attacks, and security trends. Assist in implementing security measures and preventive practices. Prepare security assessment reports and documentation. Support the team in maintaining system and data security. Eligibility Criteria Pursuing or completed a degree in Cybersecurity, Computer Science, Information Technology, or a related field. Freshers and experienced candidates are welcome to apply. Basic understanding of cybersecurity concepts and ethical hacking. Interest in learning security tools and technologies. Strong analytical thinking and problem-solving abilities. Required Skills Basic knowledge of computer networks and networking protocols. Familiarity with Windows and Linux operating systems. Understanding of cybersecurity fundamentals. Basic knowledge of tools such as Wireshark, Nmap, or Burp Suite is an advantage. Awareness of common cyber threats and vulnerabilities. Good communication, research, and documentation skills. Perks & Benefits 💰 Performance-based compensation up to ₹25,000/-. 🔍 Hands-on experience with real-world cybersecurity projects. Opportunity to explore industry-relevant security tools. Practical exposure to vulnerability assessment and threat analysis. Professional mentorship and skill development. Opportunities to enhance your technical knowledge and career prospects. Equal Opportunity JobSPhere welcomes applicants from diverse backgrounds and is committed to providing equal opportunities. We encourage a collaborative, inclusive, and supportive environment where individuals can learn, contribute, and grow professionally.",
+      "seniority": "Internship",
+      "description": "As a Cyber Security Intern at Maxgen Technologies Private Limited, you’ll build practical security skills by supporting supervised assessments and helping document findings across systems and web applications. Use Linux tools to review system configurations, permissions, logs, and basic security settings, escalating concerns to the team. Assist with authorized ethical hacking exercises, following defined scope and documenting steps, observations, and potential risks. Help assess web applications for common security issues, such as input validation weaknesses and access-control gaps. Write and refine Python scripts to automate simple checks, process scan results, or organize security data. Support vulnerability triage by recording affected components, assessing findings with guidance, and tracking remediation status. Retest resolved issues under supervision and update notes to reflect whether the original concern remains. Prepare clear, concise reports that explain findings, evidence, and practical remediation suggestions. About Company: Maxgen Technologies Private Limited (MNC) conducts web design & development, SAP professional (FICO, MM, ABAP, and SD), and corporate training in PHP/MySQL, WordPress, ASP.NET, Java framework technology, and Android mobile application. Maxgen Technologies (MNC) also provides web development, e-commerce & SEO (search engine optimization) & maintenance services for existing sites.",
       "emails": [],
       "work_mode": "On-site / not stated",
-      "found_at": "2026-12-05T22:20:39.943535+00:00"
+      "found_at": "2026-12-06T03:59:30.190463+00:00"
     }
   ]
 }
