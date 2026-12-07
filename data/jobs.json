@@ -1,54 +1,22 @@
 {
-  "generated_at": "2026-12-06T21:55:05.437519+00:00",
-  "count": 3,
+  "generated_at": "2026-12-07T03:33:41.307021+00:00",
+  "count": 1,
   "jobs": [
     {
-      "id": "4496404861",
-      "title": "Application Security Engineer — XBE",
-      "company": "XBE",
-      "location": "India",
-      "posted": "3 hours ago",
-      "posted_date": "2026-12-06",
-      "url": "https://www.linkedin.com/jobs/view/4496404861/",
-      "hours_ago": 3,
-      "applicants": "Be among the first 25 applicants",
-      "seniority": "Entry level",
-      "description": "About the role You own product and infrastructure security at XBE, from application code and dependencies to AWS, servers, credentials and deployment practices. This is a hands-on engineering role: you'll write code, improve infrastructure and coordinate security work through to safe deployment. You bring practical experience and sound judgment about where risks lie and what needs attention first. You're comfortable developing with AI coding agents, reviewing and testing their output, and shipping changes with clear verification and rollback plans. What you'll own Application and dependency security: the security of our code and the software we build on, including how vulnerabilities are assessed and resolved Infrastructure security: the security posture of our cloud environments, servers and containers Credentials and access: how keys, tokens and other secrets are protected, and how access to production systems is controlled Secure engineering practices: the controls, automation and safe use of coding agents that make security part of everyday development Safe deployments and recovery: the planning, verification, monitoring and rollback readiness around security changes Security priorities and coordination: identifying where attention is needed, aligning the right people and seeing work through to completion Technical assurance: making sure security controls work as intended and providing evidence to support compliance What we're looking for 3+ years in software engineering, DevOps or security engineering, with real hands-on application or infrastructure security work Comfortable reading and changing code in a production codebase, and willing to ship fixes yourself Working knowledge of common web application vulnerabilities (OWASP Top 10) and how to fix them Experience securing cloud infrastructure and servers, with an understanding of permissions, secrets management and safe production changes Experience with CI/CD pipelines and security tooling including SAST, SCA, container scanning or secrets detection Strong scripting skills and comfort with infrastructure-as-code and cloud configuration Able to assess risk, set priorities, coordinate work across engineers and see it through to completion Comfortable planning deployments, checking the outcome and preparing a recovery path before a change goes live Experience with, or strong interest in, using AI coding agents to automate engineering work A strong sense of ownership: you notice what needs attention, take responsibility and make sure it gets resolved Nice to have Background as a software developer who moved into security Deep experience with AWS security, container security or Kubernetes security Exposure to compliance frameworks such as SOC 2 or ISO 27001 from the engineering side Bug bounty, CTF or open-source security contributions This role is not for you if You're not a programmer. You want to manage security work without writing code, changing infrastructure and shipping fixes yourself.",
-      "emails": [],
-      "work_mode": "On-site / not stated",
-      "found_at": "2026-12-06T21:55:05.437519+00:00"
-    },
-    {
-      "id": "4497789893",
-      "title": "Cyber Security Analyst",
-      "company": "JobSPhere",
-      "location": "India",
+      "id": "4498004948",
+      "title": "Engineer - Cybersecurity Operations",
+      "company": "Tata Communications",
+      "location": "Mumbai, Maharashtra, India",
       "posted": "4 hours ago",
       "posted_date": "2026-12-06",
-      "url": "https://www.linkedin.com/jobs/view/4497789893/",
+      "url": "https://www.linkedin.com/jobs/view/4498004948/",
       "hours_ago": 4,
-      "applicants": "33 applicants",
-      "seniority": "Entry level",
-      "description": "Cyber Security Analyst Company: JobSPhere Location: Remote Employment Type: Full-Time Compensation: Performance-Based, up to ₹25,000/- About the Company JobSPhere is a technology-driven organization focused on delivering innovative IT solutions and helping businesses strengthen their digital infrastructure. We believe in leveraging modern technologies to create secure, reliable, and efficient digital environments. About the Role We are looking for a passionate and detail-oriented Cyber Security Intern who is interested in protecting digital systems and identifying potential security vulnerabilities. In this role, you will gain hands-on experience in security monitoring, vulnerability analysis, threat detection, and cybersecurity best practices while working on practical projects. Key Responsibilities 🔐 Monitor networks, systems, and applications for potential security threats. Identify vulnerabilities and assist with security assessments. Analyze suspicious activities and potential security incidents. Perform basic security testing under guidance. Research emerging cyber threats, attacks, and security trends. Assist in implementing security measures and preventive practices. Prepare security assessment reports and documentation. Support the team in maintaining system and data security. Eligibility Criteria Pursuing or completed a degree in Cybersecurity, Computer Science, Information Technology, or a related field. Freshers and experienced candidates are welcome to apply. Basic understanding of cybersecurity concepts and ethical hacking. Interest in learning security tools and technologies. Strong analytical thinking and problem-solving abilities. Required Skills Basic knowledge of computer networks and networking protocols. Familiarity with Windows and Linux operating systems. Understanding of cybersecurity fundamentals. Basic knowledge of tools such as Wireshark, Nmap, or Burp Suite is an advantage. Awareness of common cyber threats and vulnerabilities. Good communication, research, and documentation skills. Perks & Benefits 💰 Performance-based compensation up to ₹25,000/-. 🔍 Hands-on experience with real-world cybersecurity projects. Opportunity to explore industry-relevant security tools. Practical exposure to vulnerability assessment and threat analysis. Professional mentorship and skill development. Opportunities to enhance your technical knowledge and career prospects. Equal Opportunity JobSPhere welcomes applicants from diverse backgrounds and is committed to providing equal opportunities. We encourage a collaborative, inclusive, and supportive environment where individuals can learn, contribute, and grow professionally.",
+      "applicants": "25 applicants",
+      "seniority": "Not Applicable",
+      "description": "About The Company Tata Communications Redefines Connectivity with Innovation and IntelligenceDriving the next level of intelligence powered by Cloud, Mobility, Internet of Things, Collaboration, Security, Media services and Network services, we at Tata Communications are envisaging a New World of Communications Broad outline of the Role The role is responsible for managing customer queries and operations. This is an operational role that may seek appropriate level of guidance and advice to ensure delivery of quality outcomes. Minimum Qualifications & Experience Graduate with 0-4 years of experience Major Responsibilities: 24 x 7 Shift Operations for Cyber Security in supporting Anti-DDoS operations. Analyse DDoS attacks, engaging mitigation and performing customer notifications. Troubleshoot issues using defined process and standard methodologies and drive them to closure. Communicate with customers over phone, email and web portal to ensure issues are handled to their satisfaction. Handle tickets through the internal tool within committed SLAs. Working closely with technical staff in different domains to handle cross-functional activities and issues. Work with vendors to resolve internal and customer issues in a timely manner. Technical skills: Strong knowledge in TCP/IP, Subnetting, Networking / Routing (BGP), ACL, Netflow, IPSEC / GRE tunnels, Good Knowledge in Cyber Security Landscape (including DDoS attack types, vulnerabilities and preventive measures) Candidates with Knowledge in web application vulnerabilities / attacks (OWASP) , Regex, IPS Signatures, python scripting are preferable Candidate should have hands-on in either of the Anti-DDoS products such as Arbor / Radware / Akamai / Cloudflare / Imperva Incapsula / F5, etc. Should have good communications skills (both verbal and written) Qualifications: B.E / B-tech or equivalent full-time degree. 1 - 3 Years of experience in Network security / Cyber security operations (preferably in Anti-DDoS Operations). Should hold an active CCNA / CEH certification / Arbor / Radware / any other security related certification Other Knowledge & Skills Demonstration of problem-solving skills Prior experience of providing customer service support in fast paced, high availability, 24X7 environments. Maintain awareness of latest technologies in the domain Key Responsibilities Taking ownership of customer issues reported, solving their problems through by providing resolution. Researching, diagnosing, troubleshooting, identifying solutions to resolve system or application issues. Following standard procedures for proper escalation of unresolved issues to the appropriate internal teams Ensure SLA are achieved and work proactively to maintain the same.",
       "emails": [],
       "work_mode": "On-site / not stated",
-      "found_at": "2026-12-06T21:55:05.437519+00:00"
-    },
-    {
-      "id": "4498987271",
-      "title": "Cyber Security Analyst Intern",
-      "company": "TalentConnect",
-      "location": "India",
-      "posted": "4 hours ago",
-      "posted_date": "2026-12-06",
-      "url": "https://www.linkedin.com/jobs/view/4498987271/",
-      "hours_ago": 4,
-      "applicants": "37 applicants",
-      "seniority": "Entry level",
-      "description": "CYBERSECURITY ANALYST INTERN Company: JobSPhere Location: Remote Employment Type: Full-Time Compensation: Performance-Based, up to ₹25,000/- ABOUT THE COMPANY JobSPhere focuses on connecting skilled professionals with career opportunities while supporting technology, innovation, and digital security through industry-focused solutions. ABOUT THE ROLE JobSPhere is looking for a responsible and analytical Cyber Security Analyst to help protect digital systems, identify security weaknesses, and reduce potential cyber risks. The selected candidate will support security monitoring, vulnerability assessments, threat analysis, and the implementation of security best practices. KEY RESPONSIBILITIES Monitor systems and identify potential security threats. Perform vulnerability assessments and security checks. Analyze security incidents and document findings. Identify risks in networks, applications, and systems. Assist in implementing security measures and protocols. Research emerging cyber threats and security trends. Prepare security reports and maintain documentation. Recommend improvements to strengthen system security. Support security audits and compliance activities. ELIGIBILITY Bachelor's degree in Cybersecurity, Computer Science, IT, or a related field. Freshers and experienced candidates are welcome. Basic understanding of cybersecurity and network security. Interest in ethical hacking and information security. Ability to learn and adapt to new security technologies. REQUIRED SKILLS Knowledge of networking fundamentals and protocols. Understanding of operating systems, especially Linux and Windows. Familiarity with cybersecurity tools and techniques. Basic knowledge of vulnerability assessment. Awareness of common cyber threats and attacks. Strong analytical and problem-solving skills. Good communication and teamwork abilities. PERKS & BENEFITS Performance-based compensation up to ₹25,000/-. Opportunity to work on practical cybersecurity projects. Professional development and career growth. Exposure to security tools and technologies. Collaborative and supportive work environment. Recognition for outstanding contributions. EQUAL OPPORTUNITY JobSPhere promotes an inclusive and supportive workplace. We welcome candidates from diverse backgrounds who are passionate about cybersecurity, technology, and protecting digital environments. Ready to protect the digital world? Join JobSPhere and build a safer cyberspace!",
-      "emails": [],
-      "work_mode": "On-site / not stated",
-      "found_at": "2026-12-06T21:55:05.437519+00:00"
+      "found_at": "2026-12-07T03:33:41.307021+00:00"
     }
   ]
 }
