@@ -1,40 +1,88 @@
 {
-  "generated_at": "2026-12-09T02:42:03.846976+00:00",
-  "count": 2,
+  "generated_at": "2026-12-09T16:54:12.676939+00:00",
+  "count": 5,
   "jobs": [
     {
-      "id": "4498680355",
-      "title": "Security Engineer",
-      "company": "Reco Manpower - The leading HR solutions ecosystem in the IT sector",
-      "location": "Ho Chi Minh City, Vietnam",
-      "posted": "19 minutes ago",
-      "posted_date": "2026-12-09",
-      "url": "https://www.linkedin.com/jobs/view/4498680355/",
-      "hours_ago": 0,
-      "applicants": "Be among the first 25 applicants",
-      "seniority": "Entry level",
-      "description": "Job Overview We are looking for a Senior Security Engineer specializing in Vulnerability Management to join the Security team and strengthen the organization's security posture across its IT infrastructure and digital assets. In this role, you will focus on vulnerability scanning, policy compliance, findings management, and security configuration, working closely with internal technical teams and third-party service providers. Key Responsibilities Implement and maintain vulnerability scanning and policy compliance scanning across internal and external infrastructure, applications, subsidiaries, and third-party hosted environments. Establish and maintain regular scanning processes to identify, assess, and monitor security vulnerabilities and configuration weaknesses. Develop and maintain technology configuration policies to ensure secure infrastructure deployment and operations. Manage vulnerability findings, coordinate remediation activities, and track security issues through to resolution. Provide on-call support to Cyber Defence and Incident Management teams in addressing critical vulnerabilities and security exposures. Collaborate with cross-functional teams and stakeholders to improve security controls and vulnerability management processes. Develop reports and provide insights into security control effectiveness and vulnerability exposure. Communicate technical security requirements and recommendations clearly to both technical and business stakeholders. Requirements Bachelor's degree in Computer Science, Computing, or a related technical field. At least 3 years of experience in Infrastructure Vulnerability Scanning and Policy Compliance Scanning. At least 3 years of hands-on experience with a specific technology domain, such as Windows, Linux, or Database systems. At least 3 years of experience in IT Infrastructure Support, System Administration, Application Development, or Application Support. Experience in vulnerability assessment for infrastructure and applications. Good working knowledge of Vulnerability Findings Management. At least 1 year of experience in stakeholder engagement and team management or leadership. Strong understanding of information security principles and security best practices. Excellent analytical, problem-solving, communication, and stakeholder management skills. Ability to work independently, manage multiple priorities, and collaborate effectively across teams. Good English communication skills. Open to Vietnamese candidates and foreign nationals currently residing and working in Vietnam. Candidates must be currently based in Vietnam and available to work in Ho Chi Minh City under a hybrid arrangement. Preferred Qualifications Cloud-related certifications. Information Security or Cybersecurity certifications. Working Arrangement & Benefits Location: Ho Chi Minh City Working model: Hybrid, 2 days onsite per week. Contract duration: 1 year. Salary: Negotiable, up to 90M VND Gross. No probation period. Employment con",
-      "emails": [
-        "khanh.bui@reco-vn.com"
-      ],
-      "work_mode": "Hybrid",
-      "found_at": "2026-12-09T02:42:03.846976+00:00"
-    },
-    {
-      "id": "4499078371",
-      "title": "Cybersecurity Engineer",
-      "company": "Ingersoll Rand Compressor Systems & Services",
-      "location": "Bangalore Rural, Karnataka, India",
+      "id": "4474618427",
+      "title": "Associate Research Scientist in the Center for Cyber Security (CCS) - (One-Year Position)",
+      "company": "New York University Abu Dhabi",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
       "posted": "2 hours ago",
       "posted_date": "2026-12-09",
-      "url": "https://www.linkedin.com/jobs/view/4499078371/",
+      "url": "https://www.linkedin.com/jobs/view/4474618427/",
       "hours_ago": 2,
-      "applicants": "27 applicants",
+      "applicants": "43 applicants",
       "seniority": "Not Applicable",
-      "description": "Ingersoll Rand is committed to achieving workforce diversity reflective of our communities. We are an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws, regulations and ordinances. Job Title Cyber Security Engineer Location Bangalore About Us Ingersoll Rand is a global provider of mission-critical flow creation, life science and industrial solutions. Ingersoll Rand’s Global Engineering & Technology Center (GEC) in Bangalore, A GREAT PLACE TO WORK CERTIFIED WORKPLACE is driven by an ownership mindset and entrepreneurial spirit, has been a beacon of innovation for over 19 years, embodying our purpose to “Make Life Better” for our employees, customers, shareholders and the planet. The Engineering & Technology center has expertly supported a diverse range of industrial products, offering deep expertise in core and digital engineering space. By cultivating a sense of inclusion, belonging and respect, and a collaborative culture, the GEC has fostered the most talented and capable engineers, thereby playing a pivotal role in driving Ingersoll Rand’s purpose and strategic focus areas. Job & Division Summary: This Engineer role supports cyber security engineering activities for Ingersoll Rand's connected industrial products, digital platforms, and global engineering teams. The selected candidate will undergo structured training and pilot assignments for up to six months at the Engineering & Technology Center, Bangalore. Upon successful completion of the training program and assessment, the candidate will be assigned to a cyber security engineering team. Initial assignments may include vulnerability assessments, secure code and configuration reviews, threat modeling support, security monitoring, SBOM and third-party component analysis, and security documentation to prepare the candidate for mainstream project assignments. Responsibilities Post Completion Of Training Period Perform vulnerability assessments on applications, networks, cloud workloads, and connected (IoT/OT) products, and track findings to closure. Run and triage results from security scanning tools such as Nessus/Qualys/OpenVAS, Nmap, Burp Suite, and OWASP ZAP. Support secure software development (DevSecOps) by integrating SAST, DAST, and software composition analysis (e.g., SonarQube, Checkmarx, Snyk) into CI/CD pipelines. Participate in threat modeling and security design reviews for new products and features (e.g., STRIDE, Microsoft Threat Modeling Tool). Generate and review Software Bills of Materials (SBOMs) and monitor third-party and open-source components for known CVEs. M",
+      "description": "The Center for Cyber Security at New York University Abu Dhabi seeks to recruit an Associate Research Scientist for a one-year appointment to conduct state-of-the-art research in cybersecurity governance, law, policy, human factors, or the socio-behavioral dimensions of security. The researcher will be based primarily at New York University Abu Dhabi in the UAE and may collaborate closely with researchers at New York University in the United States. Ideal candidates will have excellent knowledge of human-centric cyber security, cybersecurity law, policy, or governance and must hold a PhD or equivalent terminal degree. The appointment will be for an initial fixed term of one year. Depending on performance, the contract may be extended. Responsibilities Of The Position Research Conduct world class research in systems security and privacy. Write research articles and publish work in top-tier conferences and journals. Work closely with collaborators (such as government entities and companies) to deliver ground breaking results. Supervision Mentor PhD, master, and/or bachelor students. Work with them to improve their research capability. Service Help the center in conducting workshops, conferences, competitions etc. by contributing technically and/or administratively. Essential Qualifications PhD in Cybersecurity, Information Systems, Public Policy, Law, Psychology, Behavioral Sciences, Sociology, Business, or a related interdisciplinary field with expertise in a human-centric or policy/law-oriented cybersecurity research topic. Candidate with a PhD or equivalent terminal degree and at least three years of relevant experience in the field, excluding the years spent obtaining the PhD or equivalent terminal degree. Excellent qualitative and/or quantitative research skills (e.g., policy analysis, empirical user studies, survey methodology, or behavioral experiments). Excellent communication (both writing and oral) and interpersonal skills. Can work independently and in a team. Willingness to take initiative. Applicants To Provide Cover letter and Research statement. Cover letter must include which research topic is of interest. CV (Should include all publications) Three names of referees to contact Contact: Center For Cyber Security NYUAD: ccsad@nyu.edu The terms of employment are very competitive and include housing and educational subsidies for children. Applications will be accepted immediately, and candidates will be considered until both positions are filled. About NYU Abu Dhabi https://nyuad.nyu.edu/en/ NYU Abu Dhabi is the first comprehensive liberal arts and research campus in the Middle East to be operated abroad by a major American research university. Times Higher Education ranks NYU among the top 30 universities in the world, making NYU Abu Dhabi the highest-ranked university in the UAE and MENA region. NYU Abu Dhabi has integrated a highly selective undergraduate curriculum across the disciplines with a world center for advanced research and",
+      "emails": [
+        "ccsad@nyu.edu"
+      ],
+      "work_mode": "On-site / not stated",
+      "found_at": "2026-12-09T16:54:12.676939+00:00"
+    },
+    {
+      "id": "4500271429",
+      "title": "Cyber Security Analyst Intern",
+      "company": "TalentConnect",
+      "location": "India",
+      "posted": "5 hours ago",
+      "posted_date": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4500271429/",
+      "hours_ago": 5,
+      "applicants": "Be among the first 25 applicants",
+      "seniority": "Entry level",
+      "description": "CYBERSECURITY ANALYST INTERN Company: JobSPhere Location: Remote Employment Type: Full-Time Compensation: Performance-Based, up to ₹25,000/- ABOUT THE COMPANY JobSPhere focuses on connecting skilled professionals with career opportunities while supporting technology, innovation, and digital security through industry-focused solutions. ABOUT THE ROLE JobSPhere is looking for a responsible and analytical Cyber Security Analyst to help protect digital systems, identify security weaknesses, and reduce potential cyber risks. The selected candidate will support security monitoring, vulnerability assessments, threat analysis, and the implementation of security best practices. KEY RESPONSIBILITIES Monitor systems and identify potential security threats. Perform vulnerability assessments and security checks. Analyze security incidents and document findings. Identify risks in networks, applications, and systems. Assist in implementing security measures and protocols. Research emerging cyber threats and security trends. Prepare security reports and maintain documentation. Recommend improvements to strengthen system security. Support security audits and compliance activities. ELIGIBILITY Bachelor's degree in Cybersecurity, Computer Science, IT, or a related field. Freshers and experienced candidates are welcome. Basic understanding of cybersecurity and network security. Interest in ethical hacking and information security. Ability to learn and adapt to new security technologies. REQUIRED SKILLS Knowledge of networking fundamentals and protocols. Understanding of operating systems, especially Linux and Windows. Familiarity with cybersecurity tools and techniques. Basic knowledge of vulnerability assessment. Awareness of common cyber threats and attacks. Strong analytical and problem-solving skills. Good communication and teamwork abilities. PERKS & BENEFITS Performance-based compensation up to ₹25,000/-. Opportunity to work on practical cybersecurity projects. Professional development and career growth. Exposure to security tools and technologies. Collaborative and supportive work environment. Recognition for outstanding contributions. EQUAL OPPORTUNITY JobSPhere promotes an inclusive and supportive workplace. We welcome candidates from diverse backgrounds who are passionate about cybersecurity, technology, and protecting digital environments. Ready to protect the digital world? Join JobSPhere and build a safer cyberspace!",
       "emails": [],
       "work_mode": "On-site / not stated",
-      "found_at": "2026-12-09T02:42:03.846976+00:00"
+      "found_at": "2026-12-09T16:54:12.676939+00:00"
+    },
+    {
+      "id": "4499342532",
+      "title": "Cyber Security Analyst",
+      "company": "JobSPhere",
+      "location": "India",
+      "posted": "5 hours ago",
+      "posted_date": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4499342532/",
+      "hours_ago": 5,
+      "applicants": "Be among the first 25 applicants",
+      "seniority": "Entry level",
+      "description": "Cyber Security Analyst Company: JobSPhere Location: Remote Employment Type: Full-Time Compensation: Performance-Based, up to ₹25,000/- About the Company JobSPhere is a technology-driven organization focused on delivering innovative IT solutions and helping businesses strengthen their digital infrastructure. We believe in leveraging modern technologies to create secure, reliable, and efficient digital environments. About the Role We are looking for a passionate and detail-oriented Cyber Security Intern who is interested in protecting digital systems and identifying potential security vulnerabilities. In this role, you will gain hands-on experience in security monitoring, vulnerability analysis, threat detection, and cybersecurity best practices while working on practical projects. Key Responsibilities 🔐 Monitor networks, systems, and applications for potential security threats. Identify vulnerabilities and assist with security assessments. Analyze suspicious activities and potential security incidents. Perform basic security testing under guidance. Research emerging cyber threats, attacks, and security trends. Assist in implementing security measures and preventive practices. Prepare security assessment reports and documentation. Support the team in maintaining system and data security. Eligibility Criteria Pursuing or completed a degree in Cybersecurity, Computer Science, Information Technology, or a related field. Freshers and experienced candidates are welcome to apply. Basic understanding of cybersecurity concepts and ethical hacking. Interest in learning security tools and technologies. Strong analytical thinking and problem-solving abilities. Required Skills Basic knowledge of computer networks and networking protocols. Familiarity with Windows and Linux operating systems. Understanding of cybersecurity fundamentals. Basic knowledge of tools such as Wireshark, Nmap, or Burp Suite is an advantage. Awareness of common cyber threats and vulnerabilities. Good communication, research, and documentation skills. Perks & Benefits 💰 Performance-based compensation up to ₹25,000/-. 🔍 Hands-on experience with real-world cybersecurity projects. Opportunity to explore industry-relevant security tools. Practical exposure to vulnerability assessment and threat analysis. Professional mentorship and skill development. Opportunities to enhance your technical knowledge and career prospects. Equal Opportunity JobSPhere welcomes applicants from diverse backgrounds and is committed to providing equal opportunities. We encourage a collaborative, inclusive, and supportive environment where individuals can learn, contribute, and grow professionally.",
+      "emails": [],
+      "work_mode": "On-site / not stated",
+      "found_at": "2026-12-09T16:54:12.676939+00:00"
+    },
+    {
+      "id": "4500272426",
+      "title": "Cyber Security Analyst",
+      "company": "TalentConnect",
+      "location": "India",
+      "posted": "5 hours ago",
+      "posted_date": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4500272426/",
+      "hours_ago": 5,
+      "applicants": "Be among the first 25 applicants",
+      "seniority": "Entry level",
+      "description": "Cybersecurity Analyst Company: TalentConnect Location: Remote Duration: 3 Months Internship Type: Full-Time Stipend: Performance-Based, up to ₹45,000/month 🏢 About the Company TalentConnect is committed to technology-driven innovation and practical learning. We provide aspiring professionals with opportunities to explore emerging technologies and develop industry-relevant skills through hands-on projects. 💼 About the Role We are looking for a detail-oriented Cybersecurity Intern who is interested in digital security, vulnerability assessment, and protecting systems against potential threats. You will gain practical exposure to security practices, risk identification, and cybersecurity tools. 🔐 Key Responsibilities Assist in identifying potential security vulnerabilities. Support basic vulnerability assessments and security testing. Monitor and review security logs and alerts. Research common cyber threats and attack techniques. Learn and apply security best practices for web applications and systems. Prepare security assessment reports and documentation. Assist in understanding incident response procedures. 🎓 Eligibility Criteria Students or graduates in Cybersecurity, Computer Science, IT, or related fields. Basic understanding of computer networks and operating systems. Interest in ethical hacking and information security. Good analytical and problem-solving abilities. 💻 Required Skills Networking Fundamentals (TCP/IP, DNS, HTTP) Linux and Windows Basics Cybersecurity Fundamentals Vulnerability Assessment OWASP Top 10 (basic understanding) Familiarity with tools such as Nmap, Wireshark, or Burp Suite Analytical and Research Skills 🎁 Perks & Benefits Practical exposure to cybersecurity concepts and tools. Work on security-focused learning projects. Technical mentorship and professional guidance. Internship completion certificate. Letter of Recommendation based on performance. Opportunity to develop a cybersecurity portfolio. Stipend: Performance-Based, up to ₹45,000/month 🌟 Equal Opportunity TalentConnect is an equal opportunity organization that welcomes passionate learners and encourages professional growth in the cybersecurity field.",
+      "emails": [],
+      "work_mode": "On-site / not stated",
+      "found_at": "2026-12-09T16:54:12.676939+00:00"
+    },
+    {
+      "id": "4500272141",
+      "title": "Threat & Vulnerability Analyst",
+      "company": "AFFIN Group",
+      "location": "Cyberjaya, Selangor, Malaysia",
+      "posted": "6 hours ago",
+      "posted_date": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4500272141/",
+      "hours_ago": 6,
+      "applicants": "Be among the first 25 applicants",
+      "seniority": "Not Applicable",
+      "description": "Create your future with Affin! You too can make a difference. Join us at AFFIN, where the open minds meet and be inspired by a shared commitment to great work. Here, you don’t just stay at the forefront of the industry – you can make a difference too. Job Purpose Threat and vulnerability management is to protect an organization’s information systems from cyber threats and vulnerabilities. This role involves identifying evaluating, and mitigating security risks to ensure the confidentiality, integrity, and availability of data. Professionals in this field play a crucial role in an organization’s overall cybersecurity strategy, helping to safeguard critical assets and maintain trust with customers and partners. Job Accountabilities Plan and coordinate vulnerability scanning, developing remediation activities, and overseeing the implementation of security controls. Partner and collaborate with business and technology teams to provide vulnerability and security expertise as the teams develop remediation solutions for security vulnerabilities. Establishing clear lines of communication and reporting structures so that vulnerabilities and threats are promptly reported to the appropriate authorities within the organization. Regularly scheduled reports to senior management or a dedicated security committee to keep them informed of the security posture and emerging risks. Understanding of infrastructure, IoT, application, and cloud vulnerability scanning. Ensuring that infrastructure complies with security policies and understands company security policies/standards like PCI DSS. Research and investigate new and emerging vulnerabilities, including Zero Day events, assess against risk to the corporate and production environments, and participate in external security vendors. Provide threat analysis summations to leadership along with proposed actions to minimize threats. Prepare Dashboards to visualize group risk and remediation progress updates. Work with TVM lead for audit-related matters, if any. Ensure effective and complete scanning of the corporate and production environments. Provide vulnerability risk assessment guidance to peers and stakeholders throughout the organization. Job Requirements Possess professional qualification and/or minimum Bachelor Degree in Computer Science majoring in Security. Preferable having minimum 1-3 years of IT Security related working experience in managing remediation processes. Sounds of technical experience and knowledge in vulnerability assessment processes and tools. Good working knowledge of Microsoft Office (Word, Excel, etc.). Good problem solving and ability to quickly learn and master new topics and domains – CVEs, cipher, operating system Windows / UNIX, network devices, penetrating test areas. Strong verbal and written communication skills to convey technical information to both technical and non-technical audiences. Good interpersonal skills. Ability to work with a team and a good team player. Highly self-mo",
+      "emails": [],
+      "work_mode": "On-site / not stated",
+      "found_at": "2026-12-09T16:54:12.676939+00:00"
     }
   ]
 }
