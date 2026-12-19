@@ -1,181 +1,244 @@
 {
-  "generated_at": "2026-12-19T07:59:24.837100+00:00",
-  "cards": 264,
+  "generated_at": "2026-12-19T14:15:34.021366+00:00",
+  "cards": 449,
   "rejected": [
     {
-      "title": "Senior Security Engineer",
-      "company": "Oracle",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4502512788/",
+      "title": "Security Analyst",
+      "company": "NTT DATA North America",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://www.linkedin.com/jobs/view/4495835295/",
+      "reason": "applicants: 198 applicants"
+    },
+    {
+      "title": "Senior Cyber Defense Analyst",
+      "company": "IDFC FIRST Bank",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://www.linkedin.com/jobs/view/4487607100/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Security Engineer",
-      "company": "Oracle",
-      "location": "Trivandrum, Kerala, India",
-      "url": "https://www.linkedin.com/jobs/view/4502525241/",
+      "title": "AI Investigations & Enforcement Analyst",
+      "company": "Vanguard India",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.linkedin.com/jobs/view/4486031728/",
       "reason": "title not security/junior"
     },
     {
       "title": "Junior Cybersecurity Analyst",
       "company": "TalentConnect",
       "location": "India",
-      "url": "https://www.linkedin.com/jobs/view/4504312470/",
-      "reason": "applicants: 93 applicants"
+      "url": "https://www.linkedin.com/jobs/view/4504353303/",
+      "reason": "applicants: 61 applicants"
     },
     {
-      "title": "Senior Security Engineer",
-      "company": "TalentXO",
-      "location": "Navi Mumbai, Maharashtra, India",
-      "url": "https://www.linkedin.com/jobs/view/4504323529/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Cloud Security Analyst - AWS, Azure, IT Risk Management",
-      "company": "5Exceptions Software Solutions Pvt Ltd",
-      "location": "Aurangabad, Maharashtra, India",
-      "url": "https://www.linkedin.com/jobs/view/4503359245/",
-      "reason": "experience: None yrs, Not Applicable"
-    },
-    {
-      "title": "Information Security Lead",
-      "company": "Simple2Call",
-      "location": "Navi Mumbai, Maharashtra, India",
-      "url": "https://www.linkedin.com/jobs/view/4504323381/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Network Security Engineer",
-      "company": "TalentXO",
-      "location": "Navi Mumbai, Maharashtra, India",
-      "url": "https://www.linkedin.com/jobs/view/4504320616/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "[W452WLCM] Senior AI Security Engineer",
-      "company": "ZettaMine Labs Pvt. Ltd.",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4503342416/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Network Security Engineer",
-      "company": "Secure Network Solutions India Private Limited",
-      "location": "Mumbai Metropolitan Region",
-      "url": "https://www.linkedin.com/jobs/view/4504301847/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Security Engineer",
-      "company": "Oracle",
-      "location": "Ahmedabad, Gujarat, India",
-      "url": "https://www.linkedin.com/jobs/view/4502516617/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Manager / Lead - Identity, Active Directory & Microsoft 365 Security",
-      "company": "Kotak Mahindra Bank",
-      "location": "Mumbai, Maharashtra, India",
-      "url": "https://www.linkedin.com/jobs/view/4504327445/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Founding Security Engineer",
-      "company": "CodeRound AI",
-      "location": "India",
-      "url": "https://www.linkedin.com/jobs/view/4504332454/",
-      "reason": "experience: 4 yrs, Mid-Senior level"
-    },
-    {
-      "title": "Network Security Senior Quality Engineer",
-      "company": "Flexiple",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4504315980/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Head of CISO",
-      "company": "MPurse Services Private Limited",
-      "location": "Bhubaneswar, Odisha, India",
-      "url": "https://www.linkedin.com/jobs/view/4504316601/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Dark Web Learning Intern",
-      "company": "Krunalkumar Shah",
-      "location": "Gujarat, India",
-      "url": "https://www.linkedin.com/jobs/view/4504329687/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Lead Specialist, DevSecOps",
-      "company": "Pentair",
-      "location": "Delhi, India",
-      "url": "https://www.linkedin.com/jobs/view/4503337624/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Fullstack Developer – SaaS Security",
-      "company": "r3 Consultant",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://www.linkedin.com/jobs/view/4504327094/",
-      "reason": "applicants: 111 applicants"
-    },
-    {
-      "title": "Lead Devops Engineer",
-      "company": "Sonata Software",
-      "location": "Bangalore Rural, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4504308735/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Full Stack Software Engineer",
-      "company": "Archer",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://www.linkedin.com/jobs/view/4504337085/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Core Infrastructure Engineer 2",
-      "company": "Oracle",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://www.linkedin.com/jobs/view/4504319604/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Full Stack Developer",
+      "title": "DLP Operations",
       "company": "Barclays",
       "location": "Pune Division, Maharashtra, India",
-      "url": "https://www.linkedin.com/jobs/view/4502069620/",
+      "url": "https://www.linkedin.com/jobs/view/4502075444/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Core Infrastructure Engineer 2",
-      "company": "Oracle",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4504320574/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Azure Security Lead",
-      "company": "Teladoc Health",
+      "title": "Associate Director, Crew Lead",
+      "company": "HSBC",
       "location": "Hyderabad, Telangana, India",
-      "url": "https://www.linkedin.com/jobs/view/4503336891/",
+      "url": "https://www.linkedin.com/jobs/view/4504350567/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Network Security Engineer",
-      "company": "Secure Network Solutions India Private Limited",
-      "location": "Chennai, Tamil Nadu, India",
-      "url": "https://www.linkedin.com/jobs/view/4504304924/",
-      "reason": "experience: None yrs, Not Applicable"
+      "title": "TPRM R&C - Senior Analyst",
+      "company": "Mphasis",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4504332955/",
+      "reason": "title not security/junior"
     },
     {
-      "title": "Cyber Security & Information Security Specialist",
-      "company": "SIS Certifications",
-      "location": "Gurgaon, Haryana, India",
-      "url": "https://www.linkedin.com/jobs/view/4502943444/",
-      "reason": "experience: 5 yrs, Entry level"
+      "title": "Security Center Ops Sr. Specialist_OTS/ICS_SCADA",
+      "company": "NTT DATA North America",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://www.linkedin.com/jobs/view/4495834317/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Security Research Engineer",
+      "company": "Qualys",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4460639799/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Principle Engineer - Application Security",
+      "company": "UST",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4459931217/",
+      "reason": "applicants: Over 200 applicants"
+    },
+    {
+      "title": "Staff Engineer - Application Security",
+      "company": "UST",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4459538146/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Cyber security Engineer",
+      "company": "Emerson",
+      "location": "Pune Division, Maharashtra, India",
+      "url": "https://www.linkedin.com/jobs/view/4462435290/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Product and Solution Security Expert (Firmware)",
+      "company": "Siemens",
+      "location": "Bangalore Rural, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4502587084/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cybersecurity Architect",
+      "company": "Aptiv",
+      "location": "Bengaluru East, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4472016810/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Info Security Exposure Management Specialist I B",
+      "company": "Bank of America",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://www.linkedin.com/jobs/view/4488006647/",
+      "reason": "applicants: 112 applicants"
+    },
+    {
+      "title": "Product and Solution Security Expert",
+      "company": "Siemens",
+      "location": "Bangalore Rural, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4502576539/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Security Engineer",
+      "company": "Procore Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4495831843/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead Software Engineer : Vice President _ AI Security",
+      "company": "Morgan Stanley",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4503368444/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "PSR Lead",
+      "company": "Quest Global",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4503357849/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Engineering Manager, SSCS: Supply Chain",
+      "company": "GitLab",
+      "location": "Itanagar, Arunachal Pradesh, India",
+      "url": "https://www.linkedin.com/jobs/view/4504337981/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead AI Security",
+      "company": "Coforge",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://www.linkedin.com/jobs/view/4502582738/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Systems Integration Specialist Advisor_Palo Alto Engineer",
+      "company": "NTT DATA North America",
+      "location": "Bangalore Urban, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4495819857/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead Consultant",
+      "company": "Providence India",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.linkedin.com/jobs/view/4495299245/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead Network & Security Engineer",
+      "company": "Alter Domus",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.linkedin.com/jobs/view/4495895213/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead Information Security Engineer",
+      "company": "Arctic Wolf",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4478861536/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Network Engineer I",
+      "company": "NCR Voyix",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://www.linkedin.com/jobs/view/4484951498/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Engineer - Cloud & Infra Management",
+      "company": "LTM",
+      "location": "Coimbatore, Tamil Nadu, India",
+      "url": "https://www.linkedin.com/jobs/view/4504349105/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "TR-Senior",
+      "company": "EY",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4502579539/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Consultant",
+      "company": "Chubb Fire & Security",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4503368533/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "QRM- Confidentiality & Privacy - Senior Consultant",
+      "company": "Deloitte",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://www.linkedin.com/jobs/view/4469010977/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Oracle SaaS ERP Security - Senior Manager",
+      "company": "Deloitte",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.linkedin.com/jobs/view/4492104225/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Staff Security Architect",
+      "company": "ChargePoint",
+      "location": "Gurugram, Haryana, India",
+      "url": "https://www.linkedin.com/jobs/view/4477359702/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "GRC Security Specialist",
+      "company": "NTT DATA North America",
+      "location": "Nim ka Thana, Rajasthan, India",
+      "url": "https://www.linkedin.com/jobs/view/4495824678/",
+      "reason": "applicants: Over 200 applicants"
+    },
+    {
+      "title": "Senior GRC Analyst",
+      "company": "Micron Technology",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://www.linkedin.com/jobs/view/4495306362/",
+      "reason": "title not security/junior"
     },
     {
       "title": "Head of Information Security, India",
@@ -185,164 +248,199 @@
       "reason": "title not security/junior"
     },
     {
-      "title": "AI Solution Architect – Data & AI Governance ( 10+ yrs)",
-      "company": "MindBrain",
-      "location": "India",
-      "url": "https://www.linkedin.com/jobs/view/4503343565/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Manager- Internal Audit",
-      "company": "Talent Potential Consulting",
-      "location": "Gurugram, Haryana, India",
-      "url": "https://www.linkedin.com/jobs/view/4503359220/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Head of Internal Audit",
-      "company": "NSL Sugars",
-      "location": "Banjara Hills, Telangana, India",
-      "url": "https://www.linkedin.com/jobs/view/4504324718/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Security Engineer",
-      "company": "Oracle",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4502508884/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Founding Backend Engineer & Tech Lead (India)",
-      "company": "Soyle",
-      "location": "Kochi, Kerala, India",
-      "url": "https://www.linkedin.com/jobs/view/4501155496/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Security Engineer",
-      "company": "Oracle",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4502519541/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Technical Consultant - Cyber Security",
-      "company": "Secure Network Solutions India Private Limited",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4504321049/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "AI/ML Computational Science Assoc Mgr (Artificial Intelligence, 10-14 yrs)",
-      "company": "Archer",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4504321726/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Principal AI Software Engineer",
+      "title": "TPRM R&C - Senior Analyst",
       "company": "Mphasis",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4503358342/",
+      "url": "https://www.linkedin.com/jobs/view/4504356006/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior DevOps Engineer",
-      "company": "Ralph Lauren",
+      "title": "Cybersecurity Analyst",
+      "company": "Hirely",
+      "location": "India",
+      "url": "https://www.linkedin.com/jobs/view/4504327641/",
+      "reason": "experience: 5 yrs, Entry level"
+    },
+    {
+      "title": "Team Lead - Cloud & IT Operations",
+      "company": "Security Quotient",
+      "location": "Kochi, Kerala, India",
+      "url": "https://www.linkedin.com/jobs/view/4504325939/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Developer III - Software Engineering-Full Stack(Golang, React js, AWS)",
+      "company": "UST",
+      "location": "Kochi, Kerala, India",
+      "url": "https://www.linkedin.com/jobs/view/4485887973/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "RC-REGULATORY COMPLIANCE-AI Model Consultant-Manager",
+      "company": "EY",
+      "location": "Kochi, Kerala, India",
+      "url": "https://www.linkedin.com/jobs/view/4502587147/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "EY",
+      "location": "Kochi, Kerala, India",
+      "url": "https://www.linkedin.com/jobs/view/4503374313/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Messaging Services Specialist",
+      "company": "NTT DATA North America",
+      "location": "Bangalore Urban, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4495878722/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Oracle SaaS ERP Security - Senior Manager",
+      "company": "Deloitte",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4491684699/",
+      "url": "https://www.linkedin.com/jobs/view/4492104224/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Full Stack Engineer",
-      "company": "Scoutit",
+      "title": "Solution Architect - SCON",
+      "company": "Deloitte",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4503316957/",
+      "url": "https://www.linkedin.com/jobs/view/4486590997/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Software Engineer - Apps",
-      "company": "Flexiple",
+      "title": "Senior software engineer",
+      "company": "Okta",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4504323266/",
+      "url": "https://www.linkedin.com/jobs/view/4504334666/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Principal Engineer, Software,",
-      "company": "Baxter International Inc.",
+      "title": "Information Technology Analyst",
+      "company": "Epsilon",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4503327652/",
+      "url": "https://www.linkedin.com/jobs/view/4495086747/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Principal Consultant",
-      "company": "Oracle",
+      "title": "Lead Systems Administrator",
+      "company": "Epsilon",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4502579334/",
+      "url": "https://www.linkedin.com/jobs/view/4495094419/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Principal Network Engineer",
-      "company": "HSBC",
+      "title": "Sr. Staff Cyber Security Architect",
+      "company": "GE HealthCare",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4504310129/",
+      "url": "https://www.linkedin.com/jobs/view/4480122697/",
       "reason": "title not security/junior"
     },
     {
-      "title": "IT Manager - Infrastructure Services",
-      "company": "Caterpillar Inc.",
+      "title": "Engineering Manager",
+      "company": "Commonwealth Bank",
       "location": "Bengaluru East, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4501341458/",
+      "url": "https://www.linkedin.com/jobs/view/4495815441/",
       "reason": "title not security/junior"
     },
     {
-      "title": "IT Administrator - Infrastructure & Systems Support",
-      "company": "FABDIZ",
+      "title": "Senior CyberArk Engineer",
+      "company": "Atos",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4503345809/",
+      "url": "https://www.linkedin.com/jobs/view/4485839442/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior, Infrastructure Services",
-      "company": "Forterro",
+      "title": "USI | FY27 | Audit Services | Manager, Technology Controls Advisory, Audit and Assurance - Oracle ERP GITC",
+      "company": "Deloitte",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4503342456/",
+      "url": "https://www.linkedin.com/jobs/view/4435237047/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Software Licensing Specialist",
-      "company": "Infosys",
+      "title": "Senior Cybersecurity - Control Testing",
+      "company": "AT&T",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4502581436/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cyber - IAM- Saviynt - Consultant - US Shift",
+      "company": "Deloitte",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.linkedin.com/jobs/view/4460953782/",
+      "reason": "applicants: 131 applicants"
+    },
+    {
+      "title": "Senior MS Network engineer(L2)",
+      "company": "NTT DATA, Inc.",
       "location": "Bengaluru East, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4503328662/",
+      "url": "https://www.linkedin.com/jobs/view/4494223111/",
       "reason": "title not security/junior"
     },
     {
-      "title": "SAP Platform Solution Architect",
-      "company": "Westernacher Consulting",
-      "location": "Bengaluru East, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4493618077/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Solution Architect – M&A Integration",
-      "company": "Apexon",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://www.linkedin.com/jobs/view/4504318966/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "SENIOR ENGINEER - Vulnerability Mitigation",
-      "company": "Happiest Minds Technologies",
-      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4504326477/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "ERP Manager",
-      "company": "Aliança Brasileira para Descarbonização dos Portos",
+      "title": "Content Maintenance & Lifecycle Engineer",
+      "company": "OffSec",
       "location": "United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4502534043/",
+      "url": "https://www.linkedin.com/jobs/view/4497669115/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Enterprise Security Architect Lead",
+      "company": "Chalhoub Group",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4485806998/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Solution Architect",
+      "company": "SailPoint",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4495824884/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Engineer - ICT / Security",
+      "company": "WSP in the Middle East",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4469332127/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Compute Engineer",
+      "company": "Revolut",
+      "location": "United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4479187867/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "PMC Specialist, Telecom / Digitalization Engineer",
+      "company": "Wood",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4488179954/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Principal Field Engineer - UAE",
+      "company": "Cognite",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4451628509/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Head of Finance Process & Compliance | Al-Futtaim Automotive | Finance",
+      "company": "Al-Futtaim",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4495844316/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Enterprise Account Executive, Security - Dubai",
+      "company": "Harness",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4441018098/",
       "reason": "title not security/junior"
     },
     {
@@ -353,144 +451,382 @@
       "reason": "title not security/junior"
     },
     {
-      "title": "Organizational Development Manager/HR Compliance Officer",
-      "company": "Bei Shan Tang Foundation",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4504337164/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Business, Technology & Corporate Roles [UAEN]",
-      "company": "Beijing Foreign Enterprise Management Consultants Co.,Ltd.",
+      "title": "Human Resources Manager",
+      "company": "Confidentiel",
       "location": "Dubai, United Arab Emirates",
-      "url": "https://www.linkedin.com/jobs/view/4483559589/",
+      "url": "https://www.linkedin.com/jobs/view/4504349079/",
       "reason": "title not security/junior"
     },
     {
-      "title": "cyber security compliance specialist",
-      "company": "ELITE Institute Of Training & Placement",
-      "location": "Riyadh, Saudi Arabia",
-      "url": "https://www.linkedin.com/jobs/view/4503347716/",
-      "reason": "experience: 4 yrs, Entry level"
-    },
-    {
-      "title": "Senior Incident Response Expert",
-      "company": "Sygnia",
-      "location": "Singapore, Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4479401998/",
+      "title": "Vice President, Value Delivery, Aladdin",
+      "company": "BlackRock",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4503366228/",
       "reason": "title not security/junior"
     },
     {
-      "title": "HashiCorp Vault Senior Engineer",
-      "company": "Coforge",
-      "location": "Singapore, Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4504307807/",
+      "title": "Account Executive; Emirates/Qatar",
+      "company": "OffSec",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4410036278/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Cybersecurity Engineer",
-      "company": "Coforge",
-      "location": "Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4504321211/",
-      "reason": "experience: 5 yrs, Not Applicable"
-    },
-    {
-      "title": "Senior Network Engineer - L3",
-      "company": "Coforge",
-      "location": "Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4504307803/",
+      "title": "Nuxeo / ECM Consultant (UAE/GCC)",
+      "company": "Velion Intelligence",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://www.linkedin.com/jobs/view/4502576694/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Security Engineer (Chinese speaking)",
-      "company": "Brightsight",
-      "location": "Singapore, Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4503330426/",
+      "title": "ICS Cybersecurity Engineer",
+      "company": "Air Products",
+      "location": "Duba, Tabuk, Saudi Arabia",
+      "url": "https://www.linkedin.com/jobs/view/4416684883/",
+      "reason": "applicants: Over 200 applicants"
+    },
+    {
+      "title": "SENIOR SECURITY CONSULTANT – THREAT & RISK ASSESSMENT (STRA)",
+      "company": "Jensen Hughes",
+      "location": "Riyadh Region",
+      "url": "https://www.linkedin.com/jobs/view/4495835578/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Fullstack Developer",
-      "company": "Coforge",
-      "location": "Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4504320240/",
+      "title": "Data Privacy & Security – Senior Manager",
+      "company": "Capco",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://www.linkedin.com/jobs/view/4487767052/",
       "reason": "title not security/junior"
     },
     {
-      "title": "DevOps Engineer",
-      "company": "Coforge",
-      "location": "Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4504326023/",
+      "title": "Systems Engineer",
+      "company": "A10 Networks, Inc",
+      "location": "Saudi Arabia",
+      "url": "https://www.linkedin.com/jobs/view/4453162183/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Java Full Stack Developer",
-      "company": "Coforge",
-      "location": "Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4504329008/",
+      "title": "Student Mentor",
+      "company": "OffSec",
+      "location": "Saudi Arabia",
+      "url": "https://www.linkedin.com/jobs/view/4414599656/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Legal Counsel / Senior (East)",
-      "company": "JonDavidson Pte Ltd",
-      "location": "Singapore, Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4491468965/",
+      "title": "Director of Technology – Travel & Hospitality and Government & Public Sector (Saudi Nationals Preferred)",
+      "company": "Publicis Sapient",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://www.linkedin.com/jobs/view/4493887461/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "HSSE Manager | Al-Futtaim Automotive - BYD | KSA | Riyadh",
+      "company": "Al-Futtaim",
+      "location": "Saudi Arabia",
+      "url": "https://www.linkedin.com/jobs/view/4434984659/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Director; Financial Analysis",
+      "company": "Visa",
+      "location": "Riyadh Region",
+      "url": "https://www.linkedin.com/jobs/view/4495596947/",
       "reason": "title not security/junior"
     },
     {
       "title": "Project Manager",
-      "company": "Coforge",
-      "location": "Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4504316461/",
+      "company": "Shwra | شورى",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://www.linkedin.com/jobs/view/4502580789/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Software Test Engineer, APAC Identity Engineering",
-      "company": "Entrust",
-      "location": "Punggol, North East Community Development Council, Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4503328834/",
+      "title": "Manager - EHS",
+      "company": "Larsen & Toubro",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "url": "https://www.linkedin.com/jobs/view/4503350936/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Data Project Manager (Data PM)",
-      "company": "Coforge",
+      "title": "Senior Analyst / Specialist - Cybersecurity Policies and Strategies Department",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504338451/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Analyst / Specialist - GRC",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504342368/",
+      "reason": "experience: 5 yrs, Not Applicable"
+    },
+    {
+      "title": "Senior Analyst / Specialist - GRC",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504339437/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Expert - GRC",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504352008/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Expert - Cybersecurity Policies and Strategies Department",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504348095/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Consultant - Cybersecurity Policies and Strategies Department",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504347209/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Expert - Cybersecurity Policies and Strategies Department",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504340393/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Consultant - Cybersecurity Policies and Strategies Department",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504347210/",
+      "reason": "experience: None yrs, Not Applicable"
+    },
+    {
+      "title": "Senior Expert - GRC",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504342367/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Analyst / Specialist - CS Policies and Strategies Department",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504350038/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Consultant - GRC",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504350037/",
+      "reason": "experience: None yrs, Not Applicable"
+    },
+    {
+      "title": "Senior Consultant - GRC",
+      "company": "malomatia",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4504340392/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Principal Data Architect",
+      "company": "Capco",
+      "location": "Doha, Qatar",
+      "url": "https://www.linkedin.com/jobs/view/4480106824/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Full-Stack Software Engineer, (Forward deployed), GPS",
+      "company": "Scale",
+      "location": "Kuwait City, Al Asimah, Kuwait",
+      "url": "https://www.linkedin.com/jobs/view/4488144788/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead Cybersecurity Incident Response Specialist",
+      "company": "GovTech Singapore",
       "location": "Singapore, Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4504313535/",
+      "url": "https://www.linkedin.com/jobs/view/4460952334/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Technical Delivery Manager",
-      "company": "Coforge",
+      "title": "Senior Cybersec Operations Manager",
+      "company": "StarHub",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4471622393/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior / Network Security Consultant (NDR and EDR)",
+      "company": "CPF Board",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4467360108/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cyber Security Researcher (Malware)",
+      "company": "Centre for Strategic Infocomm Technologies (CSIT)",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4206608667/",
+      "reason": "applicants: 198 applicants"
+    },
+    {
+      "title": "Cyber Mission Specialist",
+      "company": "Booz Allen Hamilton",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4487792103/",
+      "reason": "experience: 2 yrs, Not Applicable"
+    },
+    {
+      "title": "Principal Consultant - ICS/OT Cybersecurity",
+      "company": "Dragos, Inc.",
       "location": "Singapore",
-      "url": "https://www.linkedin.com/jobs/view/4504317388/",
+      "url": "https://www.linkedin.com/jobs/view/4461904310/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Network Security Operations Engineer",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504327124/",
-      "reason": "experience: None yrs, Not Applicable"
-    },
-    {
-      "title": "Senior API Security Engineer",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504322166/",
+      "title": "Manager, Cybersecurity Assurance",
+      "company": "StarHub",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4471620556/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Lead Single Sign On Engineer / IAM Engineer",
-      "company": "IITMatrix",
-      "location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-      "url": "https://www.linkedin.com/jobs/view/4504324068/",
+      "title": "Software Engineer (IAM Platform)",
+      "company": "Autodesk",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4495092459/",
+      "reason": "applicants: 59 applicants"
+    },
+    {
+      "title": "Cybersecurity Researcher | Remote",
+      "company": "Crossing Hurdles",
+      "location": "Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4504338259/",
+      "reason": "experience: None yrs, Associate"
+    },
+    {
+      "title": "Cyber Security Software Engineer (Network Devices)",
+      "company": "Centre for Strategic Infocomm Technologies (CSIT)",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4205850886/",
+      "reason": "applicants: 88 applicants"
+    },
+    {
+      "title": "Cyber Security Software Engineer (Windows)",
+      "company": "Centre for Strategic Infocomm Technologies (CSIT)",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4258444678/",
+      "reason": "applicants: 146 applicants"
+    },
+    {
+      "title": "Risk Services - Digital, Technology & Transformation Consultant",
+      "company": "PwC Singapore",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4443091936/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Security Education & Awareness Specialist",
-      "company": "UOB",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504321634/",
-      "reason": "experience: None yrs, Not Applicable"
+      "title": "Artificial Intelligence Governance Product Engineer (AI Product Engineer)",
+      "company": "UST",
+      "location": "Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4477306135/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Engineering Director, Org & Identity",
+      "company": "Airwallex",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4477385214/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Software Engineer lll, Android Velocity and Quality AI Agents",
+      "company": "Google",
+      "location": "Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4495322339/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Singtel",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4425663261/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Risk Services - AI Factory (AI Engineer), Associate / Senior Associate / Assistant Manager",
+      "company": "PwC Singapore",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4442920094/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Cloud Engineer, AWS",
+      "company": "MUFG Investor Services",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4486763296/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Artificial Intelligence Governance Product Lead (AI Product Lead)",
+      "company": "UST",
+      "location": "Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4477333138/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Assistant Director (Cloud Platforms)",
+      "company": "Ministry of Defence of Singapore",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4486214131/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Network Engineer",
+      "company": "PSA Singapore",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4354572092/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Head IT Governance and Risk Asia",
+      "company": "Julius Baer",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4385572160/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Head of Solution Architecture",
+      "company": "Dyson",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4479808183/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Regional Internal Control Manager",
+      "company": "Hermès",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4462801624/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Director, EHS Digital Transformation",
+      "company": "Advanced Energy",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4486987122/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Assistant IT Consultant (IT Compliance & Risk Management)",
+      "company": "Singapore Institute of Technology",
+      "location": "Singapore, Singapore",
+      "url": "https://www.linkedin.com/jobs/view/4486937630/",
+      "reason": "title not security/junior"
     },
     {
       "title": "Project Manager - Cybersecurity Compliance APAC",
@@ -500,94 +836,164 @@
       "reason": "title not security/junior"
     },
     {
-      "title": "Security Engineer Analyst",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504317443/",
-      "reason": "experience: 3 yrs, Not Applicable"
-    },
-    {
-      "title": "IAM Controls & Compliance Specialist",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504322159/",
-      "reason": "experience: 3 yrs, Not Applicable"
-    },
-    {
-      "title": "Lead Application Security Engineer",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504313530/",
+      "title": "DRSC Assurance - GRC, Application Management System (AMS) - Consultant / Senior Consultant",
+      "company": "Deloitte",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4433229771/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Principal Digital Security Architect",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504319371/",
+      "title": "MS Engineer L3",
+      "company": "NTT DATA, Inc.",
+      "location": "Cyberjaya, Selangor, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4412256387/",
       "reason": "title not security/junior"
     },
     {
-      "title": "IAM Governance Analyst",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504312603/",
-      "reason": "experience: 5 yrs, Not Applicable"
-    },
-    {
-      "title": "Senior Mobile Security Engineer (Android/iOS)",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504317440/",
+      "title": "Data Center Site Manager/Supervisor",
+      "company": "Bitdeer (NASDAQ: BTDR)",
+      "location": "Penang, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4502579742/",
       "reason": "title not security/junior"
     },
     {
-      "title": "AI & Platform Engineer",
-      "company": "Logic42",
+      "title": "Site Reliability Engineer II (Platform)",
+      "company": "Guidewire Software",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4488405040/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Chubb",
+      "location": "Federal Territory of Kuala Lumpur, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4487744906/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead Software Engineer (AWS & Terraform)",
+      "company": "Hilti Asia IT Services",
+      "location": "Petaling Jaya, Selangor, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4421118263/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Fullstack Engineer - Square (APAC Remote)",
+      "company": "Binance",
+      "location": "Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4486981540/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead DevOps Engineer",
+      "company": "StarHub",
+      "location": "Petaling Jaya, Selangor, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4443399729/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Technical Delivery Manager, Digital Banking",
+      "company": "UOB",
       "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4503320441/",
+      "url": "https://www.linkedin.com/jobs/view/4443137203/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Cloud Engineer (AWS)",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504314496/",
+      "title": "T&L: Quality & Risk Management - Director",
+      "company": "Deloitte",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4442277102/",
       "reason": "title not security/junior"
     },
     {
-      "title": "OCI cloud engineer",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504328120/",
+      "title": "Corporate Paralegal",
+      "company": "Autodesk",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4469674713/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Anti-Money Laundering Officer",
-      "company": "Xionex",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4503340118/",
+      "title": "People Delivery Partner SEA",
+      "company": "Global Payments Inc.",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4495838074/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Manager (Application & Data Analytics)",
-      "company": "Universiti Teknologi PETRONAS",
-      "location": "Perak, Malaysia",
-      "url": "https://www.linkedin.com/jobs/view/4503342823/",
+      "title": "Data & AI Pre-sales",
+      "company": "NTT DATA, Inc.",
+      "location": "Kelab Darul Ehsan, Selangor, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4412274914/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Strategy architect",
-      "company": "Coforge",
-      "location": "Greater Kuala Lumpur",
-      "url": "https://www.linkedin.com/jobs/view/4504306888/",
+      "title": "Specialist 3, Human Resources",
+      "company": "WD",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4486212201/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Fullstack Developer | Python",
+      "title": "People Services ELC Sr. Specialist",
+      "company": "STMicroelectronics",
+      "location": "Federal Territory of Kuala Lumpur, Malaysia",
+      "url": "https://www.linkedin.com/jobs/view/4443303914/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior DevOps Engineer (Evergreen)",
+      "company": "LSEG",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "url": "https://www.linkedin.com/jobs/view/4452393230/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead Full Stack Developer & Agentic AI Engineer",
+      "company": "ScaleGo",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "url": "https://www.linkedin.com/jobs/view/4503347923/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Application Operations Lead – .NET, Angular & Azure",
+      "company": "99x",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "url": "https://www.linkedin.com/jobs/view/4504352349/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "VMware Administrator",
       "company": "HCLTech Sri Lanka",
       "location": "Colombo, Western Province, Sri Lanka",
-      "url": "https://www.linkedin.com/jobs/view/4503354233/",
+      "url": "https://www.linkedin.com/jobs/view/4503372426/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Databricks Architect",
+      "company": "GeorgiaTEK Systems Inc.",
+      "location": "Sri Lanka",
+      "url": "https://www.linkedin.com/jobs/view/4502592461/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "QA Engineer Intern (6 months, remote)",
+      "company": "Ceylon Digital Markets",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "url": "https://www.linkedin.com/jobs/view/4503365526/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Security Engineer Consultant | IAM & Application Security | On-site",
+      "company": "Amaris Consulting | Part of Mantu",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "url": "https://www.linkedin.com/jobs/view/4504348450/",
+      "reason": "experience: 3 yrs, Not Applicable"
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "GeoComply",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "url": "https://www.linkedin.com/jobs/view/4468222496/",
       "reason": "title not security/junior"
     },
     {
@@ -598,1053 +1004,1991 @@
       "reason": "title not security/junior"
     },
     {
-      "title": "DevOps Engineer",
-      "company": "DAC Data Technology Vietnam",
-      "location": "Hanoi, Hanoi, Vietnam",
-      "url": "https://www.linkedin.com/jobs/view/4503342659/",
+      "title": "DevOps Engineer (Junior)",
+      "company": "Amaris Consulting | Part of Mantu",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "url": "https://www.linkedin.com/jobs/view/4504358080/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Specialist Internal Audit",
-      "company": "Công ty TNHH KINGKONG PQ",
-      "location": "Phú Quốc, Kien Giang, Vietnam",
-      "url": "https://www.linkedin.com/jobs/view/4503336939/",
+      "title": "Chuyên gia",
+      "company": "the LEGO Group",
+      "location": "Tân Uyên, Binh Duong, Vietnam",
+      "url": "https://www.linkedin.com/jobs/view/4502587162/",
       "reason": "title not security/junior"
     },
     {
-      "title": "FINANCE CONTROLLER DIRECTOR",
-      "company": "Gene Solutions",
+      "title": "Manager, Legal & Secretariat",
+      "company": "UOB",
       "location": "Ho Chi Minh City, Vietnam",
-      "url": "https://www.linkedin.com/jobs/view/4491692849/",
+      "url": "https://www.linkedin.com/jobs/view/4478864713/",
       "reason": "title not security/junior"
     },
     {
-      "title": "C&B Specialist",
-      "company": "Seedcom Group",
-      "location": "Quận 7, Ho Chi Minh City, Vietnam",
-      "url": "https://www.linkedin.com/jobs/view/4503333114/",
+      "title": "Senior Lead HSE Auditor",
+      "company": "Hitachi Energy",
+      "location": "Thành Phố Bắc Ninh, Bac Ninh, Vietnam",
+      "url": "https://www.linkedin.com/jobs/view/4480339935/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Chuyên viên chính sách và phúc lợi C&B",
-      "company": "Appota",
-      "location": "Phường Láng Hạ, Hanoi, Vietnam",
-      "url": "https://www.linkedin.com/jobs/view/4503323620/",
+      "title": "Senior Application Engineer (Security)",
+      "company": "Johnson Controls",
+      "location": "Bangkok, Bangkok City, Thailand",
+      "url": "https://www.linkedin.com/jobs/view/4468914333/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Lead Software Engineer (Full Stack), an AI-native Recruitment Software Company",
-      "company": "Thimbleful 顶针箍",
-      "location": "Bangkok City, Thailand",
-      "url": "https://www.linkedin.com/jobs/view/4503336094/",
+      "title": "Intern - Software Development App (Studying Bachelor Degree)",
+      "company": "WD",
+      "location": "Ayutthaya, Phra Nakhon Si Ayutthaya, Thailand",
+      "url": "https://www.linkedin.com/jobs/view/4412258106/",
       "reason": "title not security/junior"
     },
     {
-      "title": "IT operation L0",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "title": "Associate Application Consultant-AWS Cloud (FullStack)",
+      "company": "IBM",
+      "location": "Bangkok, Bangkok City, Thailand",
+      "url": "https://www.linkedin.com/jobs/view/4502573861/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Section Manager - ESG Digitalization",
+      "company": "BANPU Public Company Limited",
+      "location": "Bangkok, Bangkok City, Thailand",
+      "url": "https://www.linkedin.com/jobs/view/4495597661/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Data Service Engineer",
+      "company": "Makro PRO",
+      "location": "Bangkok, Bangkok City, Thailand",
+      "url": "https://www.linkedin.com/jobs/view/4469367520/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "T&T Consultant - Technology Strategy & Transformation (Telecommunication) - TH",
+      "company": "Deloitte",
+      "location": "Bangkok, Bangkok City, Thailand",
+      "url": "https://www.linkedin.com/jobs/view/4386842223/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Manager, Environmental Health & Safety",
+      "company": "WD",
+      "location": "Ayutthaya, Phra Nakhon Si Ayutthaya, Thailand",
+      "url": "https://www.linkedin.com/jobs/view/4450423205/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Associate Application Consultant-AWS Cloud (FullStack)",
+      "company": "IBM",
+      "location": "Bangkok, Bangkok City, Thailand",
+      "url": "https://www.linkedin.com/jobs/view/4502590140/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Risk Assessment Advisor / Director of Security",
+      "company": "Shangri-La Group",
       "location": "Jakarta Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4503350128/",
+      "url": "https://www.linkedin.com/jobs/view/4442972381/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Network Engineer",
-      "company": "PT Kalos Anthrope Solusi",
+      "title": "Senior Site Reliability Engineer",
+      "company": "NinjaOne",
+      "location": "Bandung, West Java, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4488114905/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Technical Project Manager",
+      "company": "Avanade",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4487746851/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Corporate Support Functions Audit Team Leader",
+      "company": "UOB",
       "location": "Jakarta, Indonesia",
-      "url": "https://www.linkedin.com/jobs/view/4503358021/",
+      "url": "https://www.linkedin.com/jobs/view/4469366926/",
       "reason": "title not security/junior"
     },
     {
-      "title": "(Contract) IT Human Resources (HR.)",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "location": "Greater Bandung",
-      "url": "https://www.linkedin.com/jobs/view/4503334341/",
+      "title": "KYC Analyst",
+      "company": "UOB",
+      "location": "Jakarta, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4465791525/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Junior Operations Performance Management",
-      "company": "Allianz Indonesia",
-      "location": "Gambir, Jakarta, Indonesia",
-      "url": "https://www.linkedin.com/jobs/view/4503341752/",
+      "title": "合规法务专员",
+      "company": "Wanfeng Auto Holding Group Co. Ltd",
+      "location": "Lembang, West Java, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4503363422/",
       "reason": "title not security/junior"
     },
     {
-      "title": "SEO/SEM Generalist",
-      "company": "Coins.ph",
-      "location": "Taguig, National Capital Region, Philippines",
-      "url": "https://www.linkedin.com/jobs/view/4501094645/",
+      "title": "VP-Head of Financial Non Bank",
+      "company": "PT. Indosat Tbk",
+      "location": "Jakarta, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4443544889/",
       "reason": "title not security/junior"
     },
     {
-      "title": "AI Engineer",
-      "company": "Coforge",
-      "location": "Makati, National Capital Region, Philippines",
-      "url": "https://www.linkedin.com/jobs/view/4504318317/",
+      "title": "Software Developer",
+      "company": "NTT DATA, Inc.",
+      "location": "Jakarta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4470114983/",
       "reason": "title not security/junior"
     },
     {
-      "title": "AI Powered QA Lead",
-      "company": "Coforge",
-      "location": "Makati, National Capital Region, Philippines",
-      "url": "https://www.linkedin.com/jobs/view/4504317382/",
+      "title": "Team Lead for Donor-Funded MSME Data Platform",
+      "company": "Palladium: Make It Possible",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4469371721/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Director, Risk Strategy (Fraud & AML | Fiat + Crypto)",
-      "company": "Coins.ph",
-      "location": "Taguig, National Capital Region, Philippines",
-      "url": "https://www.linkedin.com/jobs/view/4503320986/",
+      "title": "Associate Quality Assurance",
+      "company": "NTT DATA, Inc.",
+      "location": "Jakarta Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4494201974/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Internal Auditor",
-      "company": "Roxas & Company Inc",
-      "location": "Navotas, National Capital Region, Philippines",
-      "url": "https://www.linkedin.com/jobs/view/4503338111/",
+      "title": "Systems Analyst",
+      "company": "PT HM Sampoerna Tbk.",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4495825680/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Legal Counsel",
-      "company": "Coins.ph",
-      "location": "Taguig, National Capital Region, Philippines",
-      "url": "https://www.linkedin.com/jobs/view/4501321882/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Manager Tech B2C",
-      "company": "Philip Morris International",
-      "location": "Makati, National Capital Region, Philippines",
-      "url": "https://www.linkedin.com/jobs/view/4489457218/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Auditor (Remote)",
-      "company": "Asiacruit",
-      "location": "Philippines",
-      "url": "https://www.linkedin.com/jobs/view/4504323029/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Azure Platform Engineer (Insurance, 12-month)",
-      "company": "Michael Page",
-      "location": "Hong Kong SAR",
-      "url": "https://www.linkedin.com/jobs/view/4501906848/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Customer AI & Analytics Product, Principal (Senior Manager for Data & AI Product Management)",
-      "company": "AIA Hong Kong and Macau",
-      "location": "Hong Kong, Hong Kong SAR",
-      "url": "https://www.linkedin.com/jobs/view/4504313268/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "シニアセキュリティコンサルタント",
-      "company": "株式会社ジーグラビティ | G-Gravity Co., Ltd.",
-      "location": "Minato, Tokyo, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4503329105/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "AVP, Info Security Governance, Risk & Control",
-      "company": "MetLife",
-      "location": "Tokyo, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4430498386/",
-      "reason": "applicants: 78 applicants"
-    },
-    {
-      "title": "IT Manager",
-      "company": "Farooq77 AI",
-      "location": "Ai, Tokushima, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4503353250/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "《26617》【川越】防災情報システムのSE業務◆年間休日127日／在宅勤務制度あり",
-      "company": "doda (デューダ)",
-      "location": "Saitama, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4504326231/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "☁️ CLOUD, PLATFORM & ENGINEERING LEADERS – JAPAN 💰 JPY 20M-30M /Yearly 📍 Tokyo, Osaka, Nagoya or Fukuoka",
-      "company": "Superstars",
-      "location": "Japan",
-      "url": "https://www.linkedin.com/jobs/view/4504329618/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "IDT Service Management Manager",
-      "company": "BAT",
-      "location": "Tokyo, Tokyo, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4504304878/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Customer Success Manager",
-      "company": "Strategy",
-      "location": "Tokyo, Tokyo, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4504310493/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Customer Success Manager – Financial Services (Japan)",
-      "company": "Feathery",
-      "location": "Tokyo, Tokyo, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4504314703/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "データ分析・事業企画／クレジットカード",
-      "company": "株式会社丸井グループ",
-      "location": "Nakano, Tokyo, Japan",
-      "url": "https://www.linkedin.com/jobs/view/4503335942/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "HR Data Analyst Specialist",
-      "company": "DHL Supply Chain",
-      "location": "Japan",
-      "url": "https://www.linkedin.com/jobs/view/4503084880/",
+      "title": "IT Executive",
+      "company": "IDP Education Ltd",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "url": "https://www.linkedin.com/jobs/view/4502580515/",
       "reason": "title not security/junior"
     },
     {
       "title": "IT Security Analyst",
-      "company": "Northline Assembly",
-      "location": "Stuttgart, Baden-Württemberg, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504315558/",
-      "reason": "no visa sponsorship mentioned"
+      "company": "Descartes Systems Group",
+      "location": "Makati, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4496004179/",
+      "reason": "applicants: 53 applicants"
     },
     {
-      "title": "Information Security Analyst",
-      "company": "Phare Consulting Group",
-      "location": "Frankfurt, Hesse, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504321837/",
-      "reason": "no visa sponsorship mentioned"
+      "title": "GSO CIRC Fraud Analyst",
+      "company": "ADP",
+      "location": "Makati, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4459903697/",
+      "reason": "title not security/junior"
     },
     {
-      "title": "IT-Systemadministrator Schwerpunkt Cyber Security (W/M/D)",
-      "company": "Studydrive",
-      "location": "Pforzheim, Baden-Württemberg, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503319705/",
+      "title": "Manager, Security Engineering",
+      "company": "GCash",
+      "location": "Metro Manila",
+      "url": "https://www.linkedin.com/jobs/view/4495309010/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Fraud and Risk Management Lead",
+      "company": "Afni, Inc.",
+      "location": "Quezon City, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4494194352/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Security Surveillance Analyst",
+      "company": "Afni, Inc.",
+      "location": "Quezon City, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4475786886/",
+      "reason": "applicants: 179 applicants"
+    },
+    {
+      "title": "Senior Microsoft Active Directory Engineer",
+      "company": "IDEMIA Public Security",
+      "location": "Makati, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4495812205/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Manager, Information Risk Management",
+      "company": "Manulife",
+      "location": "Quezon City, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4486979275/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "AI Agent Quality Engineer",
+      "company": "Netskope",
+      "location": "Taguig, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4443789415/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Professional, SOX IT Specialist",
+      "company": "Coca-Cola Europacific Partners",
+      "location": "Manila, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4504339863/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Full Stack Software Engineer",
+      "company": "Manulife",
+      "location": "Makati, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4495088783/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "AI Agent Developer",
+      "company": "Netskope",
+      "location": "Taguig, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4443781763/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Manager, Sr. Software Engineer",
+      "company": "GCash",
+      "location": "Metro Manila",
+      "url": "https://www.linkedin.com/jobs/view/4414725073/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Sr Systems Developer (DevOps Engineer)",
+      "company": "Thermo Fisher Scientific",
+      "location": "Taguig, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4492692962/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "AU Senior Technical Developer (018-1569)",
+      "company": "Hunt St",
+      "location": "Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4503020158/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "React/NodeJS Full Stack Software Engineer",
+      "company": "White Cloak Technologies, Inc.",
+      "location": "Pasig, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4485888999/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Emerson",
+      "location": "Mandaluyong, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4462809178/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "AI Engineer - Internship",
+      "company": "QIMA",
+      "location": "Cebu, Central Visayas, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4495596949/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Data & AI Acceleration Manager",
+      "company": "JTI",
+      "location": "Taguig, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4486944635/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Technology Services Delivery Lead",
+      "company": "Manulife",
+      "location": "Quezon City, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4469416111/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "IT Site Lead",
+      "company": "Chevron",
+      "location": "Makati, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4502584657/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Analyst, Service Desk",
+      "company": "White & Case LLP",
+      "location": "Makati, National Capital Region, Philippines",
+      "url": "https://www.linkedin.com/jobs/view/4494673896/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Consultant/Senior Consultant - Cyber Defense & Resilience(OT) - Hong Kong",
+      "company": "Deloitte",
+      "location": "Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4488101546/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Engagement Delivery Lead (Data, Insurance Industry)",
+      "company": "Cognizant",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4451944362/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Asset Management - Control Management - Vice President",
+      "company": "JPMorganChase",
+      "location": "Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4471603259/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Operations - APAC Head of Performance, Risk, and Compliance Analytics - Executive Director",
+      "company": "JPMorganChase",
+      "location": "Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4459902088/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Consultant / Senior Consultant - Banking and Capital Markets (Risk Advisory) - Regulatory & Financial Risk - Hong Kong(107260)",
+      "company": "Deloitte",
+      "location": "Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4479831159/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Manager, IT Project Management (18-month contract)",
+      "company": "The Hong Kong Jockey Club",
+      "location": "Sha Tin District, Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4488144892/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "WeLab Bank - Senior Manager, PMO (Tech)",
+      "company": "WeLab Bank",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4479340990/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Technical Manager, Business Analysis (18-month contract)",
+      "company": "The Hong Kong Jockey Club",
+      "location": "Sha Tin District, Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4488159216/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Assistant Manager/ Manager, Transaction Monitoring",
+      "company": "China Construction Bank (Asia)",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4504337808/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Product Manager – AI & Digital Transformation | Banking",
+      "company": "Capco",
+      "location": "Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4488146725/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Principal Cybersecurity Consultant",
+      "company": "Verizon",
+      "location": "Tokyo, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4495837168/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Security Governance Manager - Product Development Division General Management Department ,Product Development Division, Rakuten Payment, Inc. (Secondment)",
+      "company": "Rakuten",
+      "location": "Tokyo, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4463172661/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "サイバーセキュリティ戦略室_サイバーセキュリティ戦略責任者候補（ゼネラルマネージャー）",
+      "company": "一般財団法人GovTech東京",
+      "location": "Shinjuku-ku, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4413923489/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "【2042】_HG_【東京勤務】四輪サイバーセキュリティ技術開発（法規認可対応）",
+      "company": "Honda",
+      "location": "Minato, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4416209189/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Professional Services Consultant",
+      "company": "Zscaler",
+      "location": "Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4495840266/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "【M_56】【2041】_HG_※管理職※【東京勤務】四輪サイバーセキュリティ技術開発（法規認可対応）",
+      "company": "Honda",
+      "location": "Minato, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4416203240/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "情報セキュリティ・プライバシーガバナンス部 AIガバナンスマネージメント課：プリンシパルAIリスクマネジメントスペシャリスト（ISPD）",
+      "company": "Rakuten",
+      "location": "Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4460952464/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "【2WP/EYS2】AI-supported Cybersecurity Governance",
+      "company": "Bosch Japan",
+      "location": "Yokohama, Kanagawa, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4492297311/",
+      "reason": "applicants: 63 applicants"
+    },
+    {
+      "title": "Principal Specialist Sales Engineer - Sec Ops",
+      "company": "Zscaler",
+      "location": "Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4476157397/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "デジタル基盤G_クラウド基盤エンジニア/DevOps・Platform（エキスパート）",
+      "company": "一般財団法人GovTech東京",
+      "location": "Shinjuku-ku, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4340120907/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Sr Sales Engineer",
+      "company": "Black Duck",
+      "location": "Tokyo, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4494757089/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Software Engineer (Site Reliability) - Mercari Crossborder",
+      "company": "Mercari, Inc.",
+      "location": "Minato, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4435509289/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "プリセールスSE-エンタープライズアカウント担当 (Soulution Consultant)",
+      "company": "Palo Alto Networks",
+      "location": "Chiyoda, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4450119755/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Technical Account Lead",
+      "company": "OffSec",
+      "location": "Japan",
+      "url": "https://www.linkedin.com/jobs/view/4498915846/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Principal AI Risk Management Specialist - AI Governance Management Section, Information Security & Privacy Governance Department (ISPD)",
+      "company": "Rakuten",
+      "location": "Tokyo, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4462153249/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Transformation Architect - Enterprise",
+      "company": "Zscaler",
+      "location": "Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4437123819/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Transformation Architect - Major",
+      "company": "Zscaler",
+      "location": "Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4437139046/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Head of Data (Analytics & Governance)",
+      "company": "Randstad Japan",
+      "location": "Greater Tokyo Area",
+      "url": "https://www.linkedin.com/jobs/view/4459967018/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "AI Risk Management Specialist - AI Governance Management Section, Information Security & Privacy Governance Department (ISPD)",
+      "company": "Rakuten",
+      "location": "Tokyo, Tokyo, Japan",
+      "url": "https://www.linkedin.com/jobs/view/4479841743/",
       "reason": "experience: None yrs, Not Applicable"
     },
     {
-      "title": "Information Security Officer (m/w/d) - Jobbird.com",
-      "company": "Jobster",
-      "location": "Reutlingen, Baden-Württemberg, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503334943/",
+      "title": "Associate, IT Infrastructure",
+      "company": "Celestica",
+      "location": "Japan",
+      "url": "https://www.linkedin.com/jobs/view/4479142174/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Data Security Specialist",
-      "company": "Netrolynx AI",
+      "title": "Analyst Security Operation Center SOC (w/m/d)",
+      "company": "Komm.ONE",
+      "location": "Stuttgart, Baden-Württemberg, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4502583755/",
+      "reason": "experience: None yrs, Not Applicable"
+    },
+    {
+      "title": "IT Security Engineer (m/w/d)",
+      "company": "Michael Page",
+      "location": "Hamburg, Hamburg, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4495837501/",
+      "reason": "experience: None yrs, Mid-Senior level"
+    },
+    {
+      "title": "Senior Cloud Security Engineer - AWS (m/f/d)",
+      "company": "Spryker",
+      "location": "Berlin Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4504344536/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cyber Security Integrator (d/m/w)",
+      "company": "Airbus Defence and Space",
+      "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4494226395/",
+      "reason": "experience: None yrs, Not Applicable"
+    },
+    {
+      "title": "OT/IT Security & Process Control Systems Specialist (d/m/w) - Schönbach",
+      "company": "Henkel",
+      "location": "Herborn, Hesse, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4487015726/",
+      "reason": "experience: None yrs, Mid-Senior level"
+    },
+    {
+      "title": "IT SECURITY MANAGER (M/W/D)",
+      "company": "Wilken Software Group",
+      "location": "Ulm, Baden-Württemberg, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4487750442/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "IT Security Engineer (w/m/d) DevSecOps",
+      "company": "DekaBank",
+      "location": "Wiesbaden, Hesse, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4345270390/",
+      "reason": "applicants: 195 applicants"
+    },
+    {
+      "title": "IT-Forensik Analyst - Datensicherung",
+      "company": "Hassmann IT-Forensik GmbH",
+      "location": "Teltow, Brandenburg, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4502585408/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Consultant Forensic - eDiscovery (m/w/d) in München",
+      "company": "Deloitte",
+      "location": "Munich, Bavaria, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4412852585/",
+      "reason": "no visa sponsorship mentioned"
+    },
+    {
+      "title": "Consultant Forensic - eDiscovery (m/w/d) in Frankfurt (Main)",
+      "company": "Deloitte",
+      "location": "Frankfurt, Hesse, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4412858524/",
+      "reason": "no visa sponsorship mentioned"
+    },
+    {
+      "title": "Security Engineer (m/w/d)",
+      "company": "Resmed",
       "location": "Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504314947/",
+      "url": "https://www.linkedin.com/jobs/view/4495837868/",
+      "reason": "experience: None yrs, Not Applicable"
+    },
+    {
+      "title": "Cyber Security Specialist",
+      "company": "Hyra",
+      "location": "Baden-Württemberg, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4504335539/",
       "reason": "experience: None yrs, Associate"
     },
     {
-      "title": "IT-Systemadministrator (W/M/D)",
-      "company": "Studydrive",
-      "location": "Pforzheim, Baden-Württemberg, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503329222/",
+      "title": "Technical Cloud Compliance Engineer (all genders)",
+      "company": "adesso as a service GmbH",
+      "location": "Leipzig, Saxony, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4486978156/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Identity and Access Specialist",
-      "company": "Postcrane IT",
-      "location": "Berlin, Berlin, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504332390/",
-      "reason": "no visa sponsorship mentioned"
-    },
-    {
-      "title": "IT Engineer Network & Communications (m/w/d)",
-      "company": "SMA Solar",
-      "location": "Kassel, Hesse, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503336528/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Global Active Directory Administrator (m/w/d)",
-      "company": "mamgo | Talente 🔗 Jobs",
-      "location": "Ruit, Baden-Württemberg, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503345502/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "IT Systemadministrator (m/w/d)",
-      "company": "A+Videoclinic GmbH",
-      "location": "Erfurt, Thuringia, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504318961/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Promotion - IT (m/w/d)",
-      "company": "Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg",
-      "location": "Hamburg, Hamburg, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503323959/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Linux-Systemadministrator (m/w/d)",
-      "company": "Michels Unternehmensgruppe",
-      "location": "Berlin, Berlin, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504328310/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior DevOps / Cloud Engineer (m/w/d)",
-      "company": "QAVION GROUP",
-      "location": "Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504324775/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Founding Software Engineer (m/w/d)",
-      "company": "dreifach.ai",
+      "title": "Senior Cloud Architekt (m/w/d) – Containerizing",
+      "company": "CGI",
       "location": "Cologne, North Rhine-Westphalia, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504332515/",
+      "url": "https://www.linkedin.com/jobs/view/4487784697/",
       "reason": "title not security/junior"
     },
     {
-      "title": "DevOps Engineer",
-      "company": "ResolveOps",
-      "location": "Frankfurt, Hesse, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504339060/",
-      "reason": "title not security/junior"
+      "title": "Teamleiter Product Cyber Security Management (m/w/d/kA)",
+      "company": "KOSTAL Group",
+      "location": "Dortmund, North Rhine-Westphalia, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4461762547/",
+      "reason": "applicants: 106 applicants"
     },
     {
-      "title": "AI Engineer für agentische Workflows, Produktanforderungen & Evaluation (gn)",
-      "company": "PropertyExpert GmbH",
-      "location": "Monheim, North Rhine-Westphalia, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504308571/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Associate Network Administrator",
-      "company": "The Ninth Seat",
-      "location": "Frankfurt, Hesse, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504321302/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Wirtschaftsinformatiker als Netzwerkarchitekt (m/w/d)",
-      "company": "Deutsche Rentenversicherung Baden-Württemberg",
-      "location": "Karlsruhe, Baden-Württemberg, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503345024/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Manager AI Adoption and Legal & Governance Engineering (all genders)",
-      "company": "Zalando",
-      "location": "Berlin, Berlin, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504302830/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Compliance & Prozess Manager (m/w/d)",
-      "company": "Finanz Informatik",
-      "location": "Frankfurt am Main, Hesse, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503346355/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "IT Compliance Experte - Strategischer Einkauf (m/w/d)",
-      "company": "Finanz Informatik",
-      "location": "Frankfurt am Main, Hesse, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503342467/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Compliance Expert (m/w/d) - Jobbird.com",
-      "company": "Jobster",
-      "location": "Verl, North Rhine-Westphalia, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4503339737/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Access Management Specialist",
-      "company": "Postcrane IT",
-      "location": "Berlin, Berlin, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504330526/",
-      "reason": "no visa sponsorship mentioned"
-    },
-    {
-      "title": "IT Systems Administrator",
-      "company": "Phare Consulting Group",
+      "title": "Product Manager - Anti Financial Crime (m/f/x)",
+      "company": "Scalable Capital",
       "location": "Munich, Bavaria, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504318972/",
+      "url": "https://www.linkedin.com/jobs/view/4486965946/",
       "reason": "title not security/junior"
     },
     {
-      "title": "IT System Administrator (m/w/d)",
-      "company": "Mightycare",
-      "location": "Hennef, North Rhine-Westphalia, Germany",
-      "url": "https://www.linkedin.com/jobs/view/4504332378/",
+      "title": "IT-Netzwerk & Security Engineer (m/w/d)",
+      "company": "Michael Page",
+      "location": "Hamburg, Hamburg, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4488139339/",
+      "reason": "experience: None yrs, Mid-Senior level"
+    },
+    {
+      "title": "Senior Technical Consultant - Palo Alto (m/w/d)",
+      "company": "NTT DATA, Inc.",
+      "location": "Bad Homburg, Hesse, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4485857285/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Technical Information Security Officer",
-      "company": "Delta Solutions",
-      "location": "Groningen, Groningen, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4504308721/",
+      "title": "IT-Systemadministrator (m/w/d) mit Schwerpunkt Security & Netzwerk - Hybrid",
+      "company": "QCG Computer",
+      "location": "Eschweiler, North Rhine-Westphalia, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4502582753/",
+      "reason": "experience: None yrs, Associate"
+    },
+    {
+      "title": "IT-COMPLIANCE MANAGER* / CONSULTANT* IT-COMPLIANCE",
+      "company": "NEW YORKER",
+      "location": "Brunswick, Lower Saxony, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4263615260/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Seniorfachberater 2nd-line ISMS / BCM / RIM / KI (m/w/d)",
+      "company": "Finanz Informatik",
+      "location": "Frankfurt am Main, Hesse, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4504335875/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Datenschutz und Compliance Specialist (m/w/d)",
+      "company": "BECK Stellenmarkt",
+      "location": "Munich, Bavaria, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4504342743/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Director Global Regulatory Affairs and Compliance - AI and Digital Health",
+      "company": "Sonova Group",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4495846293/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Manager Information Security (m/w/d)",
+      "company": "Thales",
+      "location": "Coblenz, Rhineland-Palatinate, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4471891412/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Consultant IT-Assurance, Risk & Compliance - Financial Services (m/w/d) in Leipzig",
+      "company": "Deloitte",
+      "location": "Leipzig, Saxony, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4461267742/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Consultant IT-Assurance, Risk & Compliance - Financial Services (m/w/d) in Hannover",
+      "company": "Deloitte",
+      "location": "Hannover, Lower Saxony, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4461264810/",
       "reason": "title not security/junior"
     },
     {
       "title": "Information Security Officer",
-      "company": "Delta Solutions",
-      "location": "Groningen, Groningen, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4504312449/",
+      "company": "Latchform",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4503365599/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Interim Adviseur Informatiebeveiliging",
-      "company": "EIFFEL",
-      "location": "Utrecht, Utrecht, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4491331033/",
+      "title": "Senior IAM Consultant - Security / IGA / Cloud (m/w/d)",
+      "company": "amiconsult GmbH",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4502594299/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Beleidsmedewerker Informatiebeveiliging en ICT",
-      "company": "Docentenmarktplaats.nl",
-      "location": "Delft, South Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4504301936/",
+      "title": "Consultant Informationssicherheit und IT Security (w/m/d)",
+      "company": "HiSolutions AG",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4338742632/",
+      "reason": "applicants: 114 applicants"
+    },
+    {
+      "title": "Cyber Security Consultant (m/w/d) – Security Advisor | Teilzeit",
+      "company": "Arctic Wolf",
+      "location": "Germany",
+      "url": "https://www.linkedin.com/jobs/view/4479177256/",
+      "reason": "applicants: 51 applicants"
+    },
+    {
+      "title": "Praktikant IT-Beratung/Prüfung Schwerpunkt Banken oder Versicherungen (Financial Services) (w/m/d)",
+      "company": "EY",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4320209211/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Technical Support Specialist",
-      "company": "Entrust",
-      "location": "Haarlem, North Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4470956588/",
+      "title": "Senior Incident Response Analyst",
+      "company": "Conscia",
+      "location": "Gouda, South Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4501136701/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Technical Support Specialist (on-location or hybrid)",
-      "company": "Entrust",
-      "location": "Haarlem, North Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4462465638/",
-      "reason": "title not security/junior"
+      "title": "Security Operations Specialist",
+      "company": "BAM Nederland",
+      "location": "Bunnik, Utrecht, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4479163973/",
+      "reason": "applicants: 50 applicants"
     },
     {
-      "title": "Teamlead Security",
-      "company": "Delta Solutions",
-      "location": "Groningen, Groningen, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4504321162/",
-      "reason": "experience: None yrs, Not Applicable"
-    },
-    {
-      "title": "Solution Architect",
-      "company": "Delta Solutions",
-      "location": "Groningen, Groningen, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4504320181/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "MDM Beheerder Android",
-      "company": "Delta Solutions",
-      "location": "Utrecht, Utrecht, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4504318246/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Product Owner Team netwerken",
-      "company": "Delta Solutions",
-      "location": "Utrecht, Utrecht, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4504317237/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Software engineer",
-      "company": "Utrecht University",
-      "location": "Utrecht, Utrecht, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4501679563/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "De Rijksoverheid zoekt: Privacy Officer / Plv. CPO OCW Concern",
-      "company": "Minister van Onderwijs, Cultuur en Wetenschap | Rianne Letschert",
-      "location": "The Hague, South Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4503331873/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Interim functionaris gegevensbescherming",
-      "company": "EIFFEL",
-      "location": "The Hague, South Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4491310780/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Domein Architect",
-      "company": "All About Work",
-      "location": "The Hague, South Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4504303958/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Manager Enterprise Data Management",
-      "company": "Deloitte",
+      "title": "Security Engineer",
+      "company": "Picnic Technologies",
       "location": "Amsterdam, North Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4503329982/",
-      "reason": "title not security/junior"
+      "url": "https://www.linkedin.com/jobs/view/4495859063/",
+      "reason": "applicants: 82 applicants"
     },
     {
-      "title": "Senior Manager Enterprise Architecture",
-      "company": "Deloitte",
+      "title": "Global OT Security Expert",
+      "company": "Henkel",
       "location": "Amsterdam, North Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4503331871/",
+      "url": "https://www.linkedin.com/jobs/view/4495887752/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Programmanager Data Sociaal Domein",
-      "company": "OverheidZZP",
-      "location": "Alphen aan den Rijn, South Holland, Netherlands",
-      "url": "https://www.linkedin.com/jobs/view/4504316334/",
+      "title": "Cyber Defense Project Manager",
+      "company": "Accenture the Netherlands",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4477289669/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Staff Software Engineer - AI Accelerator Card Security Engineer - Cork, Ireland",
-      "company": "Qualcomm Innovation Center, Inc.",
-      "location": "Cork, County Cork, Ireland",
-      "url": "https://www.linkedin.com/jobs/view/4503358215/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Vulnerability Management Engineer",
-      "company": "Cpl",
-      "location": "Dublin, County Dublin, Ireland",
-      "url": "https://www.linkedin.com/jobs/view/4477697290/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Compliance Governance Manager",
-      "company": "Ilkari",
-      "location": "Dublin, County Dublin, Ireland",
-      "url": "https://www.linkedin.com/jobs/view/4482754535/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Python Data Warehouse Developer",
-      "company": "Cpl",
-      "location": "Dublin, County Dublin, Ireland",
-      "url": "https://www.linkedin.com/jobs/view/4483120919/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Head of Deal Desk - International",
-      "company": "Anthropic",
-      "location": "Dublin, County Dublin, Ireland",
-      "url": "https://www.linkedin.com/jobs/view/4503334716/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Cybersecurity Analyst",
-      "company": "Netrolynx AI",
-      "location": "United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504315952/",
+      "title": "Ervaren Information Security Consultant bij MNP Solutions",
+      "company": "MNP Solutions",
+      "location": "Breukelen, Utrecht, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4467091101/",
       "reason": "experience: None yrs, Associate"
+    },
+    {
+      "title": "Risk & Information Security Manager",
+      "company": "VDL ETG Almelo",
+      "location": "Almelo, Overijssel, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4442750541/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Identity Platform Engineer",
+      "company": "Planet",
+      "location": "Haarlem, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4478780751/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lightwell Security Technical Account Manager (Middleware)",
+      "company": "Red Hat",
+      "location": "Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4478488965/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Application Engineer",
+      "company": "Fortaegis Technologies",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4495809324/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cybersecurity Researcher | Remote",
+      "company": "Crossing Hurdles",
+      "location": "Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4504346014/",
+      "reason": "experience: None yrs, Associate"
+    },
+    {
+      "title": "DevOps Fullstack Engineer",
+      "company": "Swisscom",
+      "location": "Rotterdam, South Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4460974746/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Software Engineer II",
+      "company": "Diligent",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4494204281/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "OpenShift Engineer – Platform team",
+      "company": "Openbaar Ministerie",
+      "location": "Utrecht, Utrecht, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4486983205/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cloud Platform Architect",
+      "company": "4PS",
+      "location": "Ede, Gelderland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4471865373/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Platform & Software Engineer bij Hiber",
+      "company": "&Work",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4496017468/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Engineering Manager",
+      "company": "Doghouse Recruitment",
+      "location": "The Randstad, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4503352854/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior AI Engineer",
+      "company": "delaware the Netherlands",
+      "location": "Den Bosch, North Brabant, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4500265704/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Network Architect",
+      "company": "Centric",
+      "location": "Gouda, South Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4474893347/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Specialist Solutions Engineer, Cloudflare One - Russian or Hebrew speaking",
+      "company": "Cloudflare",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4476484053/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Solutions Architect GRC-12 Month Fixed Term Contract",
+      "company": "Workiva",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4469004685/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Director of Internal Audit (CAE)",
+      "company": "ARC People: Audit, Risk en Compliance",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4504347298/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Integrity Program Management Lead",
+      "company": "ABB",
+      "location": "Rotterdam, South Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4502594100/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Risk Lead",
+      "company": "Dustin",
+      "location": "Arnhem-Nijmegen Region",
+      "url": "https://www.linkedin.com/jobs/view/4495850433/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "(Junior) Privacy Officer (HBO)",
+      "company": "ZCUR - Informatiebeveiliging en Privacy",
+      "location": "Almelo, Overijssel, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4503252146/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Internship IT Service Specialist",
+      "company": "MediaMarkt Benelux",
+      "location": "Rotterdam, South Holland, Netherlands",
+      "url": "https://www.linkedin.com/jobs/view/4485822349/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Graduate Cyber Security Analyst (Cyber Academy)",
+      "company": "McKesson",
+      "location": "Cork, County Cork, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4504355111/",
+      "reason": "no visa sponsorship mentioned"
+    },
+    {
+      "title": "TVM Analyst",
+      "company": "Primark",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4495839989/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead Security Engineer",
+      "company": "JPMorganChase",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4460779949/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Head of Information Security",
+      "company": "Mercury",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4487365429/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Chief Information Security Officer",
+      "company": "Marshall Aerospace",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4503360967/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Embedded Software Security Engineer - Cork, IRL",
+      "company": "Qualcomm",
+      "location": "Cork, County Cork, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4487304460/",
+      "reason": "applicants: 78 applicants"
+    },
+    {
+      "title": "Sr. Staff Platform Operations Engineer (with OpenStack)",
+      "company": "Cloudera",
+      "location": "Greater Dublin",
+      "url": "https://www.linkedin.com/jobs/view/4471453863/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior IT Generalist",
+      "company": "RemoExperts",
+      "location": "Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4470900220/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Software Architect",
+      "company": "BearingPoint",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4477838131/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Principal Engineer (R-20004)",
+      "company": "Dun & Bradstreet",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4488114024/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Sr. Software Developer - Java",
+      "company": "McKesson",
+      "location": "Cork, County Cork, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4504343599/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Java Software Developer",
+      "company": "McKesson",
+      "location": "Cork, County Cork, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4504356058/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Lead Agentic AI Engineer",
+      "company": "Marsh",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4495595938/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Software Engineer Lead",
+      "company": "Acuity",
+      "location": "Cork, County Cork, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4435118882/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Azure Cloud Solution Architect",
+      "company": "BearingPoint",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4476324870/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Network Support Engineer",
+      "company": "Verizon",
+      "location": "Limerick, County Limerick, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4487789139/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Network Engineer, Operations & Support",
+      "company": "Meta",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4477369757/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Data Privacy Specialist",
+      "company": "Camden Recruitment Partners",
+      "location": "Dublin, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4504349272/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Director Quality and Compliance Operations",
+      "company": "GE HealthCare",
+      "location": "Cork, County Cork, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4495889276/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Assistant General Counsel – Product",
+      "company": "Payward",
+      "location": "Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4494390183/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Assistant Company Secretary",
+      "company": "Ardonagh Europe",
+      "location": "Dublin 9, County Dublin, Ireland",
+      "url": "https://www.linkedin.com/jobs/view/4488027381/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior SOC Analyst - Incident Response",
+      "company": "GHD",
+      "location": "Cheshire West And Chester, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4460295754/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Incident Responder (DFIR)",
+      "company": "Tesco Technology",
+      "location": "Welwyn Garden City, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4479975634/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Incident Responder (DFIR)",
+      "company": "Tesco",
+      "location": "Welwyn Garden City, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4479980509/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Detection Engineer",
+      "company": "Darktrace",
+      "location": "Cambridge, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4480109817/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Staff Incident Responder",
+      "company": "GE HealthCare",
+      "location": "United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4487770867/",
+      "reason": "title not security/junior"
     },
     {
       "title": "Cyber Security and Compliance Officer",
       "company": "Betsi Cadwaladr University Health Board",
       "location": "Bangor-On-Dee, Wales, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504326192/",
+      "url": "https://www.linkedin.com/jobs/view/4504349289/",
       "reason": "experience: None yrs, Not Applicable"
     },
     {
-      "title": "Principal Security Design Consultant",
-      "company": "M Group",
-      "location": "London, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504100895/",
+      "title": "Security Operations Tech Lead",
+      "company": "Verily Health",
+      "location": "Haynes, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4486911807/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Product Cyber Security - Undergraduate Placement 2027",
-      "company": "targetjobs UK",
-      "location": "Bristol, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4503334288/",
+      "title": "Security Engineer | Generalist",
+      "company": "ARQ",
+      "location": "London, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4487319275/",
+      "reason": "applicants: 58 applicants"
+    },
+    {
+      "title": "Senior Threat Intelligence Analyst",
+      "company": "Intact Insurance UK",
+      "location": "London Area, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4485807202/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Staff Software Engineer - Security",
+      "company": "Flow Engineering",
+      "location": "London, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4485860792/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "AI Security Engineer",
+      "company": "GoldFern",
+      "location": "London Area, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4504346119/",
+      "reason": "experience: None yrs, Mid-Senior level"
+    },
+    {
+      "title": "Platform Professional Services Senior Consultant (AI), (Remote, GBR)",
+      "company": "CrowdStrike",
+      "location": "United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4494209610/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cyber Vulnerability Researcher",
+      "company": "BAE Systems",
+      "location": "Manchester, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4495841805/",
       "reason": "experience: None yrs, Not Applicable"
     },
     {
-      "title": "Principal Product Security Engineer",
-      "company": "CFC",
+      "title": "Senior Application Security Engineer",
+      "company": "Thought Machine",
       "location": "London, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4470441326/",
+      "url": "https://www.linkedin.com/jobs/view/4495801653/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "AI Security Researcher",
+      "company": "CommonAI CIC",
+      "location": "Cambridge, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4483726898/",
+      "reason": "experience: None yrs, Mid-Senior level"
+    },
+    {
+      "title": "Staff Product Security Engineer",
+      "company": "Tide",
+      "location": "England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4478460291/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Principal Solutions Experience Engineer - Platform Delivery",
+      "company": "Rapid7",
+      "location": "Belfast, Northern Ireland, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4487366447/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior DevSecOps Engineer",
+      "company": "Betway Global",
+      "location": "London, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4468585132/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior DevSecOps Architect",
+      "company": "Archer",
+      "location": "London, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4495360492/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior DevSecOps Architect",
+      "company": "JPMorganChase",
+      "location": "Greater London, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4490838602/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Consultant, Cyber, Cloud, FS",
+      "company": "EY",
+      "location": "Bristol, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4494203560/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Software Engineer, Guardian",
+      "company": "OpenAI",
+      "location": "London, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4486920782/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Consultant, Cyber, Cloud, FS",
+      "company": "EY",
+      "location": "Edinburgh, Scotland, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4493899778/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Specialist Solutions Engineer (Security, Networking, Cloud Platform)",
+      "company": "Databricks",
+      "location": "London, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4460763089/",
       "reason": "title not security/junior"
     },
     {
       "title": "Senior Cyber Security Architect",
       "company": "M Group",
       "location": "London, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504315174/",
+      "url": "https://www.linkedin.com/jobs/view/4504333718/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Security Operations Manager / Cybersecurity Operations Lead",
-      "company": "GenerativX",
-      "location": "United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4503332672/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Staff Software Developer",
-      "company": "Entrust",
-      "location": "Cambridge, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4474314659/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "2nd Line Technical Analyst (Out of Hours)",
-      "company": "Focus Group",
-      "location": "Borehamwood, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4482470618/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Infrastructure Engineer",
-      "company": "s1jobs",
-      "location": "Edinburgh, Scotland, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504301971/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "CTO // Co-Founder // Early Stage Engineer (Full-Stack + AI)",
-      "company": "GrowthStage",
-      "location": "London Area, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4500826344/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Software Engineer, Payments",
-      "company": "Apple",
-      "location": "London, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504301793/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Staff Software Development Engineer - Enterprise AI Platform #5069",
-      "company": "GRAIL",
-      "location": "London, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504199937/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Lead Software Engineer (Commercial & Investment Bank)",
-      "company": "Archer",
-      "location": "Bournemouth, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504335157/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Technology Graduate",
-      "company": "Liberty Blume",
+      "title": "Head of Cyber Security",
+      "company": "Stowe Family Law LLP",
       "location": "Leeds, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4468582969/",
+      "url": "https://www.linkedin.com/jobs/view/4495334818/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Forward Deployed Engineer",
-      "company": "SymphonyAI",
-      "location": "London, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4503328606/",
+      "title": "Lead Information Security Analyst, GRC",
+      "company": "Cirrus Logic",
+      "location": "Edinburgh, Scotland, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4402381886/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Associate, Full-Stack Engineer II",
-      "company": "Archer",
-      "location": "Manchester, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504319823/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Cloud Engineer",
-      "company": "Netrolynx AI",
-      "location": "United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504329518/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Member of Technical Staff, Infrastructure (Remote)",
-      "company": "Crewlia",
-      "location": "United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4503337724/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Portfolio Lead",
+      "title": "BISO Group Control",
       "company": "Barclays",
+      "location": "Knutsford, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4502065771/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cyber Governance, Risk and Compliance Manager",
+      "company": "Mobilize Financial Services",
+      "location": "Maple Cross, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4495329129/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Assistant General Counsel",
+      "company": "Thomson Reuters",
       "location": "London, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504319456/",
+      "url": "https://www.linkedin.com/jobs/view/4466528184/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Enterprise Architect - Platform & Cloud",
-      "company": "Telent Technology Services Ltd",
-      "location": "Warwick, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4500002424/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "System Management Expert",
-      "company": "GSK",
-      "location": "Ware, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504306880/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior OT Security Compliance Consultant",
-      "company": "M Group",
+      "title": "Senior Data Protection Manager",
+      "company": "Lockton",
       "location": "London, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4498176729/",
+      "url": "https://www.linkedin.com/jobs/view/4496016276/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Enterprise Data Architect",
-      "company": "Skywaves Rise",
-      "location": "Wokingham, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504328632/",
+      "title": "Technology GRC Analyst",
+      "company": "Janus Henderson Investors",
+      "location": "London Area, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4477319189/",
+      "reason": "applicants: Over 200 applicants"
+    },
+    {
+      "title": "Solutions Architect GRC-12 Month Fixed Term Contract",
+      "company": "Workiva",
+      "location": "London Area, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4468792931/",
       "reason": "title not security/junior"
     },
     {
-      "title": "1st Line Technical Analyst",
-      "company": "Focus Group",
-      "location": "Borehamwood, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4482466590/",
+      "title": "Senior Attestations and Client Audit Manager (D&A DORA)",
+      "company": "LSEG",
+      "location": "Nottingham, England, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4469486399/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Security Consultant",
-      "company": "Hoare Lea",
-      "location": "Bristol, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4503344621/",
+      "title": "Graduate Security Engineer",
+      "company": "Sweco",
+      "location": "London Area, United Kingdom",
+      "url": "https://www.linkedin.com/jobs/view/4477388126/",
+      "reason": "applicants: 163 applicants"
+    },
+    {
+      "title": "Information Security Officer (m/f/d)",
+      "company": "ASSA ABLOY Group",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4433163899/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Security Engineer | Generalist",
+      "company": "ARQ",
+      "location": "Cracow, Małopolskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4487315380/",
       "reason": "experience: None yrs, Not Applicable"
+    },
+    {
+      "title": "IS Operations Manager for Operational Technology Security Services",
+      "company": "ABB",
+      "location": "Cracow, Małopolskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4504350075/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Security Specialist - Penetration Tester",
+      "company": "thyssenkrupp Group Services Gdańsk Sp. z o.o.",
+      "location": "Gdańsk, Pomorskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4502588128/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Technical Lead, IT Security",
+      "company": "Deel",
+      "location": "Poland",
+      "url": "https://www.linkedin.com/jobs/view/4486601313/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "I&T GRC Information Security Specialist",
+      "company": "DS Smith",
+      "location": "Cracow Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4460050674/",
+      "reason": "applicants: 63 applicants"
+    },
+    {
+      "title": "IAM Engineer",
+      "company": "Thomson Reuters",
+      "location": "Gdańsk, Pomorskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4479171282/",
+      "reason": "experience: 3 yrs, Not Applicable"
+    },
+    {
+      "title": "INFORMATION SECURITY RISK MANAGER",
+      "company": "JTI",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4432252791/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Test Engineer - Penetration Tester - Tieto Tech Consulting (m/f/d)",
+      "company": "Tieto",
+      "location": "Wrocław, Dolnośląskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4435806399/",
+      "reason": "applicants: 81 applicants"
+    },
+    {
+      "title": "SAP Security & GRC Consultant (f/m)",
+      "company": "NATEK",
+      "location": "Poland",
+      "url": "https://www.linkedin.com/jobs/view/4495848060/",
+      "reason": "experience: None yrs, Not Applicable"
+    },
+    {
+      "title": "Lead Site Reliability Engineer",
+      "company": "Sabre",
+      "location": "Cracow, Małopolskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4479129374/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Network Operations Expert",
+      "company": "Nordea",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4479830213/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Network Security Architect",
+      "company": "Circle K",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4373173301/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Security Engineer",
+      "company": "Brightstar Lottery",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4469601118/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cybersecurity Researcher | Remote",
+      "company": "Crossing Hurdles",
+      "location": "Poland",
+      "url": "https://www.linkedin.com/jobs/view/4504337364/",
+      "reason": "experience: None yrs, Associate"
     },
     {
       "title": "Senior Software Engineer",
       "company": "WP Engine",
       "location": "Cracow, Małopolskie, Poland",
-      "url": "https://www.linkedin.com/jobs/view/4504322339/",
+      "url": "https://www.linkedin.com/jobs/view/4504338659/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Staff Software Engineer",
-      "company": "WP Engine",
-      "location": "Cracow, Małopolskie, Poland",
-      "url": "https://www.linkedin.com/jobs/view/4504317599/",
+      "title": "Senior AWS DevOps Engineer",
+      "company": "Base.com Poland",
+      "location": "Wrocław, Dolnośląskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4478436908/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Principal Network Engineer",
-      "company": "HSBC",
-      "location": "Cracow Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4504309110/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "IS Technology Specialist",
-      "company": "ABB",
-      "location": "Cracow, Małopolskie, Poland",
-      "url": "https://www.linkedin.com/jobs/view/4504318192/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Staff Software Engineer",
-      "company": "WP Engine",
+      "title": "DevSecOps Architect",
+      "company": "SoftServe",
       "location": "Poland",
-      "url": "https://www.linkedin.com/jobs/view/4504329195/",
+      "url": "https://www.linkedin.com/jobs/view/4486774373/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Java Developer (Kafka, Angular)",
-      "company": "IT Factory",
-      "location": "Warsaw, Mazowieckie, Poland",
-      "url": "https://www.linkedin.com/jobs/view/4504312551/",
+      "title": "Engineering Manager, SSCS: Supply Chain",
+      "company": "GitLab",
+      "location": "Poland",
+      "url": "https://www.linkedin.com/jobs/view/4504346629/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Snowflake & Azure",
-      "company": "Us3 Consulting",
-      "location": "Warsaw, Mazowieckie, Poland",
-      "url": "https://www.linkedin.com/jobs/view/4504327541/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "IT Consultant (f/m)",
-      "company": "Netcompany",
-      "location": "Warsaw, Mazowieckie, Poland",
-      "url": "https://www.linkedin.com/jobs/view/4504319136/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Global HRIS & HR Operations Specialist",
-      "company": "PayU",
-      "location": "Warsaw, Mazowieckie, Poland",
-      "url": "https://www.linkedin.com/jobs/view/4499833638/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Associate Director, CPMQ Global Regions",
-      "company": "Takeda",
-      "location": "Warsaw, Mazowieckie, Poland",
-      "url": "https://www.linkedin.com/jobs/view/4503332956/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Platform Rollout Lead",
-      "company": "ABB",
+      "title": "Senior Staff Software Engineer",
+      "company": "WP Engine",
       "location": "Cracow, Małopolskie, Poland",
-      "url": "https://www.linkedin.com/jobs/view/4504319142/",
+      "url": "https://www.linkedin.com/jobs/view/4504353236/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Security Operations Analyst- ClubLink Corporate Office",
-      "company": "ClubLink",
-      "location": "King City, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4503330482/",
+      "title": "Senior Software Engineer",
+      "company": "WP Engine",
+      "location": "Cracow, Małopolskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4504340626/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Specialist - Cybersecurity",
-      "company": "Parkland Corporation",
+      "title": "Senior Network Engineer – Tieto Tech Consulting (m/f/d)",
+      "company": "Tieto",
+      "location": "Szczecin, Zachodniopomorskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4479842520/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Base.com Poland",
+      "location": "Wrocław, Dolnośląskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4478436905/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Consultant | Technology GRC with German",
+      "company": "PwC Polska",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4479100843/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Compliance Manager",
+      "company": "Akamai Technologies",
+      "location": "Cracow, Małopolskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4488184273/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Business Risk Manager (Platform)",
+      "company": "Revolut",
+      "location": "Poland",
+      "url": "https://www.linkedin.com/jobs/view/4479344021/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Compliance Counsel",
+      "company": "SimCorp",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4471483911/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Solution Architect (M365) | f/m/d",
+      "company": "ERGO",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4495813485/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Internship in Access Control Team",
+      "company": "UBS",
+      "location": "Cracow, Małopolskie, Poland",
+      "url": "https://www.linkedin.com/jobs/view/4495322457/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Security Operations Analyst - Microsoft Sentinel and Defender",
+      "company": "EY",
+      "location": "Ottawa, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4469359279/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Manager, Threat Hunting & Incident Response",
+      "company": "PwC Canada",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4504352328/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cybersecurity Incident Coordinator",
+      "company": "KPMG Canada",
+      "location": "Kanata, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488480658/",
+      "reason": "experience: 5 yrs, Not Applicable"
+    },
+    {
+      "title": "Senior Security Engineer - Insider Threat",
+      "company": "Affirm",
       "location": "Calgary, Alberta, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504188368/",
+      "url": "https://www.linkedin.com/jobs/view/4486967692/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Analyste de la sécurité des TI",
-      "company": "McGill University",
+      "title": "Coordonnateur (trice), Cyberincidents, Sécurité numérique",
+      "company": "KPMG Canada",
+      "location": "Vaughan, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488476731/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Conseiller(ère) en sécurité TI",
+      "company": "Sollio Agriculture",
+      "location": "Longueuil, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4442669649/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cyber Forensic Senior Manager (Bilingual FR/EN)",
+      "company": "PwC Canada",
       "location": "Montreal, Quebec, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4503347179/",
+      "url": "https://www.linkedin.com/jobs/view/4504351363/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Sr. Engineer - Automation, Falcon Complete (Remote, CAN)",
-      "company": "CrowdStrike",
-      "location": "New Brunswick, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4502564968/",
-      "reason": "title not security/junior"
+      "title": "Spécialiste de la sécurité des applications PAM",
+      "company": "COFOMO",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4501077485/",
+      "reason": "experience: None yrs, Not Applicable"
     },
     {
-      "title": "Sr. Engineer - Automation, Falcon Complete (Remote, CAN)",
-      "company": "CrowdStrike",
-      "location": "Greater Halifax Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4502569877/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Head of Enterprise Security",
-      "company": "Klue",
-      "location": "Vancouver, British Columbia, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504320190/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Manager - Asset Protection, Global Fulfillment Safety and Strategy | Contract until March 2028",
-      "company": "lululemon",
-      "location": "Brampton, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4503341360/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Head of Enterprise Security",
-      "company": "Klue",
+      "title": "Application Security Engineer",
+      "company": "TMX Group",
       "location": "Toronto, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504309703/",
+      "url": "https://www.linkedin.com/jobs/view/4488182561/",
+      "reason": "applicants: 71 applicants"
+    },
+    {
+      "title": "Director of CIAM Operations",
+      "company": "Scotiabank",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4495340490/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Conseiller·ère principal·e - sécurité de l'information",
-      "company": "Videotron",
-      "location": "Montreal, Quebec, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504317293/",
+      "title": "Cyber Forensic Director (Bilingual FR/EN)",
+      "company": "PwC Canada",
+      "location": "Québec, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4504336924/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Technical Specialist",
-      "company": "Bosch Building Technologies North America",
-      "location": "Victoria, British Columbia, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4503329658/",
+      "title": "Senior Security Engineer - Insider Threat",
+      "company": "Affirm",
+      "location": "Windsor, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4486961827/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Sr. Engineer - Automation, Falcon Complete (Remote, CAN)",
+      "title": "Cybersecurity Incident Coordinator",
+      "company": "KPMG Canada",
+      "location": "Lethbridge, Alberta, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488490140/",
+      "reason": "experience: 5 yrs, Not Applicable"
+    },
+    {
+      "title": "Coordonnateur (trice), Cyberincidents, Sécurité numérique",
+      "company": "KPMG Canada",
+      "location": "Greater Sudbury, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488495148/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Enterprise Major Incident Manager",
+      "company": "Financial Services Regulatory Authority of Ontario (FSRA)",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4495343549/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Sr. Software Engineer II, AI on Sensor – Mac, Linux, or Windows (Hybrid)",
       "company": "CrowdStrike",
-      "location": "Greater Calgary Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4502577404/",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4477072776/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Technical Specialist",
-      "company": "Bosch Building Technologies North America",
-      "location": "Ottawa, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4503334511/",
+      "title": "Superviseur·e TI",
+      "company": "Soucy",
+      "location": "St-Jérôme, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4495598683/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Information Technology Security Consultant",
-      "company": "Members Health Inc.",
+      "title": "Senior Embedded Product Security Engineer, Docker Desktop",
+      "company": "Docker, Inc",
       "location": "Canada",
-      "url": "https://www.linkedin.com/jobs/view/4503300086/",
-      "reason": "experience: None yrs, Mid-Senior level"
-    },
-    {
-      "title": "Sr. Engineer - Automation, Falcon Complete (Remote, CAN)",
-      "company": "CrowdStrike",
-      "location": "Greater Winnipeg Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4502570852/",
+      "url": "https://www.linkedin.com/jobs/view/4408028952/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Sr. Engineer - Automation, Falcon Complete (Remote, CAN)",
-      "company": "CrowdStrike",
-      "location": "Greater Toronto Area, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4502570853/",
+      "title": "Cyber Forensic Senior Manager (Bilingual FR/EN)",
+      "company": "PwC Canada",
+      "location": "Québec, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4504351364/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Full Stack Developer - IAM",
-      "company": "Autodesk",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4493588789/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Software Engineering",
-      "company": "HSBC",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504197451/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Engineer - Payments Platform",
-      "company": "Xero",
+      "title": "Manager, Threat Hunting & Incident Response",
+      "company": "PwC Canada",
       "location": "Vancouver, British Columbia, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504319293/",
+      "url": "https://www.linkedin.com/jobs/view/4504352326/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Senior Full-Stack Software Developer",
-      "company": "CGI",
-      "location": "Halifax, Nova Scotia, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504324069/",
+      "title": "Cybersecurity Researcher | Remote",
+      "company": "Crossing Hurdles",
+      "location": "Canada",
+      "url": "https://www.linkedin.com/jobs/view/4504345015/",
+      "reason": "experience: None yrs, Associate"
+    },
+    {
+      "title": "Ingénieur(e) DevSecOps",
+      "company": "KPMG Canada",
+      "location": "St John’s, Newfoundland and Labrador, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488092924/",
+      "reason": "experience: None yrs, Not Applicable"
+    },
+    {
+      "title": "DevSecOps Engineer",
+      "company": "KPMG Canada",
+      "location": "St John’s, Newfoundland and Labrador, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488097754/",
+      "reason": "experience: 2 yrs, Not Applicable"
+    },
+    {
+      "title": "Carrière en Technologies de l'information",
+      "company": "Beneva",
+      "location": "Québec, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4207338873/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Conseiller principal, livraison SD-WAN",
-      "company": "Bell",
-      "location": "Montreal, Quebec, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4497201071/",
-      "reason": "title not security/junior"
+      "title": "Ingénieur(e) DevSecOps",
+      "company": "KPMG Canada",
+      "location": "Sault Ste. Marie, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488101638/",
+      "reason": "experience: None yrs, Not Applicable"
     },
     {
-      "title": "Conseiller principal, livraison SD-WAN",
-      "company": "Bell",
-      "location": "Laval, Quebec, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4497081970/",
-      "reason": "title not security/junior"
+      "title": "DevSecOps Engineer",
+      "company": "KPMG Canada",
+      "location": "North Bay, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488107416/",
+      "reason": "experience: 2 yrs, Not Applicable"
     },
     {
-      "title": "Senior Google Cloud Network and Landing Zone Specialist",
-      "company": "Intelliscient Inc",
-      "location": "Ottawa, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4502078250/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "AVP, IT Audit Services",
-      "company": "Co-operators",
-      "location": "Guelph, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504197045/",
-      "reason": "experience: 10 yrs, Not Applicable"
-    },
-    {
-      "title": "AVP, IT Audit Services",
-      "company": "Co-operators",
-      "location": "Burlington, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504181824/",
-      "reason": "experience: 10 yrs, Not Applicable"
-    },
-    {
-      "title": "Spécialiste de l'IA",
-      "company": "Bell",
-      "location": "Montreal, Quebec, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4497096200/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Spécialiste de l'IA",
-      "company": "Bell",
+      "title": "Senior Manager, AI Security Engineering",
+      "company": "Scotiabank",
       "location": "Toronto, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4497091718/",
+      "url": "https://www.linkedin.com/jobs/view/4495313585/",
       "reason": "title not security/junior"
     },
     {
-      "title": "PMO Program Manager (Data Governance & Transformation Use Cases)",
-      "company": "Motion Recruitment",
+      "title": "Staff Software Engineer, Fullstack (Account Management)",
+      "company": "Affirm",
+      "location": "Calgary, Alberta, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4486966676/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "TECHNICAL LEAD SAILPOINT (GIA)",
+      "company": "Chrome Technologies",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4503354851/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Deployment Lead, FDE (TOR)",
+      "company": "Doppel",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4470494944/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Software Engineer, Backend (Trust Infra)",
+      "company": "Affirm",
+      "location": "Calgary, Alberta, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4495312432/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Ingénieur(e) DevSecOps",
+      "company": "KPMG Canada",
+      "location": "Boisbriand, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488100636/",
+      "reason": "experience: None yrs, Not Applicable"
+    },
+    {
+      "title": "Tech lead (concepteur) GIA",
+      "company": "Beneva",
+      "location": "Québec, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4485552056/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Manager, GRC",
+      "company": "KPMG Canada",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4333932774/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cybersecurity Governance, Risk and Compliance Lead",
+      "company": "Kruger Inc.",
+      "location": "Montreal, Quebec, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4494227108/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "IT Director, Identity & Directory Services (HYBRID)",
+      "company": "McCormick & Company",
       "location": "Mississauga, Ontario, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4504189338/",
+      "url": "https://www.linkedin.com/jobs/view/4486772883/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Customer Success Intern - TAM - Summer 2027 (Remote, CAN)",
+      "title": "Manager - Cyber Strategy & Governance",
+      "company": "KPMG Canada",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4495887472/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Director, Legal & Privacy",
+      "company": "The Estée Lauder Companies Inc.",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4503362532/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Sr. Analyst, IT Risk, Audit & Governance",
+      "company": "Brookfield",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4447729341/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Information Technology Audit Manager",
+      "company": "PwC Canada",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4504339792/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Coordonnateur (trice), Cyberincidents, Sécurité numérique",
+      "company": "KPMG Canada",
+      "location": "Regina, Saskatchewan, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488477619/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cybersecurity Incident Coordinator",
+      "company": "KPMG Canada",
+      "location": "Regina, Saskatchewan, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4488480654/",
+      "reason": "experience: 5 yrs, Not Applicable"
+    },
+    {
+      "title": "Senior Security Engineer - Insider Threat",
+      "company": "Affirm",
+      "location": "Regina, Saskatchewan, Canada",
+      "url": "https://www.linkedin.com/jobs/view/4486971544/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Sr Security Engineer",
+      "company": "Inotiv",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4478813162/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Japanese Speaking Associate Analyst, Falcon Complete (アソシエイトセキュリティアナリスト、リモート可)",
       "company": "CrowdStrike",
-      "location": "Greater Toronto Area, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4502567082/",
+      "location": "Greater Darwin Area",
+      "url": "https://www.linkedin.com/jobs/view/4477072778/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Customer Success Intern - TAM - Summer 2027 (Remote, CAN)",
+      "title": "Senior Incident Response Manager, Global Information Security, Sydney",
+      "company": "Bank of America",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4479880500/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior InfoSec Analyst - Vulnerability...",
+      "company": "Talent",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4493892177/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Threat & Attack Researcher",
+      "company": "Optus",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4487750885/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Account Security Officer",
+      "company": "Capgemini",
+      "location": "Perth, Western Australia, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4479271236/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cyber Security Engineer - Vulnerability Management",
+      "company": "Linde Material Handling",
+      "location": "Huntingwood, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4452332354/",
+      "reason": "applicants: 80 applicants"
+    },
+    {
+      "title": "Senior Cybersecurity Engineer",
+      "company": "Enovis",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4479867827/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Enterprise Security Manager",
+      "company": "Canva",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4488095784/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Delivery Lead - Cyber Security Uplift",
+      "company": "Ubank",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4496019017/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Japanese Speaking Associate Analyst, Falcon Complete (アソシエイトセキュリティアナリスト、リモート可)",
       "company": "CrowdStrike",
-      "location": "New Brunswick, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4502566084/",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4477079474/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Support Specialist – Service Desk Intern",
-      "company": "BCAA",
-      "location": "Burnaby, British Columbia, Canada",
-      "url": "https://www.linkedin.com/jobs/view/4502564995/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Threat Analyst 2",
-      "company": "Sophos",
+      "title": "Associate Principal Resident Engineer – Perth (Western Australia)",
+      "company": "Dragos, Inc.",
       "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4488414537/",
-      "reason": "applicants: 130 applicants"
-    },
-    {
-      "title": "Cyber Security Analyst",
-      "company": "Spait Infotech",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503335860/",
-      "reason": "no visa sponsorship mentioned"
-    },
-    {
-      "title": "Solution Architect - Security, Cloud & AI Governance (Microsoft)",
-      "company": "Tech Data APAC",
-      "location": "Macquarie Park, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4494563182/",
+      "url": "https://www.linkedin.com/jobs/view/4495337588/",
       "reason": "title not security/junior"
     },
     {
       "title": "Group Executive – Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
       "company": "Bureau of Meteorology",
       "location": "Hobart, Tasmania, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504317184/",
+      "url": "https://www.linkedin.com/jobs/view/4504353006/",
       "reason": "title not security/junior"
     },
     {
-      "title": "Active directory Engineer",
-      "company": "XPT Software Australia",
-      "location": "Greater Perth Area",
-      "url": "https://www.linkedin.com/jobs/view/4504312209/",
+      "title": "Enterprise Security Manager",
+      "company": "Canva",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4488113140/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior InfoSec Analyst - Vulnerability...",
+      "company": "Talent",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4493873835/",
       "reason": "title not security/junior"
     },
     {
       "title": "Group Executive – Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
       "company": "Bureau of Meteorology",
-      "location": "Adelaide, South Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504315254/",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504339443/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cybersecurity Researcher | Remote",
+      "company": "Crossing Hurdles",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4504343135/",
+      "reason": "experience: None yrs, Associate"
+    },
+    {
+      "title": "Senior Incident Response Manager, Global Information Security, Sydney",
+      "company": "Bank of America",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4479880501/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Software Engineer, Platform. Revision Village",
+      "company": "Crimson Education",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4486936735/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior AI Engineer",
+      "company": "Yolk Digital",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503356644/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "CyberCX - Manager - GRC",
+      "company": "CyberCX, Part of Accenture",
+      "location": "Canberra, Australian Capital Territory, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4470312083/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Multiple Senior Full-stack .NET and C# AI Engineers",
+      "company": "Velan Consulting Pty Ltd",
+      "location": "Australia",
+      "url": "https://www.linkedin.com/jobs/view/4501149139/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Senior Network Engineer",
+      "company": "Superloop",
+      "location": "Brisbane, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4503364328/",
+      "reason": "title not security/junior"
+    },
+    {
+      "title": "Cloud Architect",
+      "company": "Capgemini",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4477635438/",
       "reason": "title not security/junior"
     },
     {
@@ -1655,164 +2999,17 @@
       "reason": "title not security/junior"
     },
     {
-      "title": "Automation Engineer",
-      "company": "TaskVerse",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504306612/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Systems Engineer- Linux",
-      "company": "Kinetic IT",
+      "title": "Group Executive – Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
+      "company": "Bureau of Meteorology",
       "location": "Perth, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503345408/",
+      "url": "https://www.linkedin.com/jobs/view/4504338458/",
       "reason": "title not security/junior"
     },
     {
-      "title": "ServiceNow GRC Solution Architect",
-      "company": "XPT Software Australia",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504302671/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Group Executive – Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
-      "company": "Bureau of Meteorology",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504199926/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Group Executive – Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
-      "company": "Bureau of Meteorology",
-      "location": "Darwin, Northern Territory, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504301825/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Group Executive – Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
-      "company": "Bureau of Meteorology",
+      "title": "CyberCX - Manager - Strategy & Consulting Canberra",
+      "company": "CyberCX, Part of Accenture",
       "location": "Canberra, Australian Capital Territory, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504304818/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Group Executive – Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
-      "company": "Bureau of Meteorology",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504300980/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Group Executive – Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
-      "company": "Bureau of Meteorology",
-      "location": "Perth, Western Australia, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504320026/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Group Executive – Data & Digital, Chief Information and Technology Officer and Chief Security Officer",
-      "company": "Bureau of Meteorology",
-      "location": "Brisbane, Queensland, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504316192/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Cloud Engineer",
-      "company": "TaskVerse",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504315183/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Full Stack Engineer",
-      "company": "TaskVerse",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504306598/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Full Stack Engineer (AI)",
-      "company": "XPT Software Australia",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504305573/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Software Developer",
-      "company": "Spait Infotech",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503308921/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Senior Dotnet Developer",
-      "company": "Velan Consulting Pty Ltd",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504303715/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Backend Developer",
-      "company": "TaskVerse",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504300892/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "AI Engineer",
-      "company": "TaskVerse",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504307557/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Network Engineer",
-      "company": "TaskVerse",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504318048/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "TaskVerse",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504198919/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Business Applications & Architecture Manager",
-      "company": "Rosewood Partners",
-      "location": "Melbourne, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4503319531/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "TaskVerse",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504196948/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Systems Engineer",
-      "company": "TaskVerse",
-      "location": "Australia",
-      "url": "https://www.linkedin.com/jobs/view/4504197934/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "Digital Delivery Lead",
-      "company": "Watercare Services Limited",
-      "location": "Auckland, Auckland, New Zealand",
-      "url": "https://www.linkedin.com/jobs/view/4493619005/",
-      "reason": "title not security/junior"
-    },
-    {
-      "title": "HR Advisor",
-      "company": "SYOS Aerospace",
-      "location": "Mount Maunganui, Bay of Plenty, New Zealand",
-      "url": "https://www.linkedin.com/jobs/view/4504321508/",
+      "url": "https://www.linkedin.com/jobs/view/4469447841/",
       "reason": "title not security/junior"
     }
   ]
