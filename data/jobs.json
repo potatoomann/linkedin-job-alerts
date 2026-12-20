@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-19T22:13:51.533405+00:00",
-  "count": 2,
+  "generated_at": "2026-12-20T01:03:08.213412+00:00",
+  "count": 3,
   "jobs": [
+    {
+      "id": "4504380652",
+      "title": "Penetration Tester",
+      "company": "Mediloon",
+      "location": "India",
+      "posted": "46 minutes ago",
+      "posted_date": "2026-12-20",
+      "url": "https://www.linkedin.com/jobs/view/4504380652/",
+      "hours_ago": 0,
+      "applicants": "Be among the first 25 applicants",
+      "seniority": "Entry level",
+      "description": "About this role Mediloon is hiring on behalf of a partner company in the logistics and shipping sector. This is an independent contractor engagement (fixed-fee project), with the possibility of conversion to a full-time role based on performance. Mediloon runs the shortlisting and interviews; the client makes the final hiring decision. The engagement We are looking for an experienced, ethical penetration tester to run an authorized external attack simulation against the client's environment. You will start with no credentials, no network access and no inside knowledge, the same position as a real-world attacker. Your job is to find out whether, and how, someone on the internet could gain access to the company's network or systems, and to help close those gaps. All testing is fully authorized: a signed authorization letter, written rules of engagement and an NDA will be in place before any work begins. What you'll do • Discover and map the client's internet-facing footprint: domains, IP ranges, cloud services, exposed applications and leaked credentials (OSINT) • Test that attack surface with manual techniques, not just scanners: web applications and APIs, VPN and remote-access portals, mail and other exposed services • Where access is gained, demonstrate realistic impact within the agreed rules of engagement • Document findings in a clear report: executive summary, scope and methodology, findings ranked by severity with evidence and proof of concept, and remediation guidance • Retest once fixes are in place and confirm closure What we're looking for • Proven hands-on offensive security experience, including external network and web application penetration testing • Strong manual testing skills with tools such as Burp Suite and Nmap • Solid understanding of the OWASP Top 10, authentication and session management, and common network services • Experience with Active Directory attacks is a plus • Clear, structured reporting • Comfortable working to written rules of engagement and an NDA Nice to have • Certifications such as OSCP, OSEP, PNPT, CRTP, CRTO or BSCP • A public track record: CVEs, bug bounty rankings or CTF results Practical, demonstrable experience matters more than certifications. Engagement details • Type: Independent contractor, fixed-fee project of roughly 3 to 5 weeks plus a retest • Location: Fully remote, India-based candidates preferred • Possible conversion to a full-time role after the project How to apply Apply through LinkedIn with your CV. During screening we will ask for a redacted sample penetration test report. There is no fee to apply or to be considered for this role.",
+      "emails": [],
+      "work_mode": "Remote",
+      "found_at": "2026-12-20T01:03:08.213412+00:00"
+    },
     {
       "id": "4504372701",
       "title": "Cybersecurity & Digital Intelligence Engineer",
