@@ -1,56 +1,54 @@
 {
-  "generated_at": "2026-12-21T19:05:47.404292+00:00",
+  "generated_at": "2026-12-22T01:30:36.893683+00:00",
   "count": 3,
   "jobs": [
     {
-      "id": "4504828880",
-      "title": "Junior Security & Compliance Specialist",
-      "company": "Gtemas",
-      "location": "Quận Cầu Giấy, Hanoi, Vietnam",
-      "posted": "1 hour ago",
-      "posted_date": "2026-12-21",
-      "url": "https://www.linkedin.com/jobs/view/4504828880/",
-      "hours_ago": 1,
+      "id": "4504092711",
+      "title": "AI Red Team Engineer (Intern)",
+      "company": "OneSpotAI",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "20 minutes ago",
+      "posted_date": "2026-12-22",
+      "url": "https://www.linkedin.com/jobs/view/4504092711/",
+      "hours_ago": 0,
       "applicants": "Be among the first 25 applicants",
-      "seniority": "Associate",
-      "description": "GTEMAS is hiring 1 Junior Security & Compliance Specialist, working hybrid in Hanoi, for a global data governance software company with teams in Europe and North America that is expanding its Hanoi office. You join the Security & Compliance team, report to a hiring manager in the Czech Republic and work alongside one teammate in Vietnam. Working hours overlap the European morning. Responsibilities Complete the security sections of customer questionnaires and RFPs, accurately and on time. Keep compliance documents up to date. Support security assessments of third-party vendors. Work day to day with the hiring manager in the Czech Republic and the teammate in Vietnam. Requirements Excellent written English and confident spoken English. Basic knowledge of information security, cloud and SaaS. Familiarity with ISO 27001, SOC 2 and NIST. Ideally 1 to 2 years in security, compliance, audit or IT. Strong recent graduates are considered. Benefits Salary up to VND 30,000,000 per month. Full salary during probation. 13th-month salary. 15 days of annual leave. Premium health insurance. Online language courses and a Udemy account. Company laptop. Office Monday to Thursday, work from home on Friday, plus up to 20 extra WFH days a year with approval. Interview process A short screening call (spoken English and writing), an offline test, then a 60-minute online interview with the hiring manager and a 30-minute conversation with a Hanoi teammate about team fit. Application deadline: 31 December 2026.",
+      "seniority": "Internship",
+      "description": "We are an AI security company. Our approach is simple: we attack your AI before attackers do, then fix what we find. We also build AI products for teams in healthcare, finance and logistics. About the role You will attack AI systems: chatbots, agents and MCP servers. You will turn what you find into repeatable tests, so we can catch weaknesses before real attackers do. You will work directly with the founder and ship real tooling, not toy projects. What you will do - Test LLM apps and AI agents for prompt injection, PII and PHI data leakage, tool abuse and privilege escalation - Build and improve our automated AI vulnerability assessment toolkit in Python - Red team MCP servers and agent tool chains - Write clear findings: what broke, how it broke and how to fix it - Follow new AI attack research and turn it into new tests What we are looking for - Solid Python, plus comfort with APIs, Git and the command line - Hands-on experience with LLM APIs and agent frameworks - A working understanding of how prompts, tool calling and LLM agents behave - Security curiosity: you have broken something, even in a CTF or side project - Clear written communication Nice to have - Familiarity with the OWASP Top 10 for LLM applications, MITRE ATLAS or the NIST AI RMF - Experience building or testing MCP servers - Basics of cloud, Docker or FastAPI No degree or prior job experience required. Show us what you have built. What you get - Direct mentorship from the founder at an AI security startup - Real ownership of tooling used to assess AI systems - Internship certificate and experience letter - Possible extension for strong performers",
+      "emails": [],
+      "work_mode": "On-site / not stated",
+      "found_at": "2026-12-22T01:30:36.893683+00:00"
+    },
+    {
+      "id": "4504401187",
+      "title": "IAM Intern",
+      "company": "North Star Identity",
+      "location": "India",
+      "posted": "46 minutes ago",
+      "posted_date": "2026-12-22",
+      "url": "https://www.linkedin.com/jobs/view/4504401187/",
+      "hours_ago": 0,
+      "applicants": "Be among the first 25 applicants",
+      "seniority": "Internship",
+      "description": "About the job IAM Internship | India | Remote | 6 months About Us: At North Star Identity , we specialize in helping organizations secure their digital assets by simplifying the identity and access management (IAM) process. Our mission is to provide innovative IAM solutions that enhance security while delivering a seamless user experience. As a trusted partner in cybersecurity, we empower businesses to confidently navigate the complexities of identity management in a rapidly evolving digital landscape.Job Description: We are looking for a proactive and tech-savvy IAM Technology Intern to join our team. This internship offers a unique opportunity to gain hands-on experience in identity and access management technologies, working alongside experienced professionals in a fast-paced cybersecurity startup. You will assist in the development, implementation, and maintenance of our IAM solutions, helping organizations secure their identities and manage access effectively. Key Responsibilities: In this position, you will be groomed to be a cybersecurity professional by providing exposure and training in Cybersecurity concepts, Identity and Access Management (IAM) concepts, solutions, and hands-on training, IAM services methodologies, business communication and presentation skills. Assist in the design, development, and implementation of IAM solutions and technologies. Support the integration of IAM systems with various applications and services. Participate in testing and troubleshooting IAM technologies to ensure optimal performance and security. Collaborate with cross-functional teams to gather requirements and provide technical support. Help maintain and update IAM documentation, including system configurations and user guides. Stay informed on industry trends, best practices, and emerging technologies related to IAM. Contribute to ongoing projects aimed at improving our IAM offerings and enhancing customer experience. Qualifications: Currently pursuing or have completed a degree in Computer Science, Information Technology, Cybersecurity, or a related field Strong interest in cybersecurity and desire to develop technical skills (hands-on). Ability to learn quickly and adapt to new technologies. Good communication and collaboration skills. Ability to work independently and as part of a team. Excellent analytical and problem-solving skills. Familiarity with programming/scripting languages (e.g., Python, Java, PowerShell) is a plus. What We Offer: Hands-on experience in a cutting-edge cybersecurity startup environment. Mentorship from experienced professionals in the IAM field. Opportunities for professional development and networking. Flexible working hours and potential for remote work. A stipend will be provided to eligible interns in India. How to Apply: If you are passionate about technology and eager to gain practical experience in identity and access management, we want to hear from you! Please apply directly at https://career.nsiworld.com .",
       "emails": [],
       "work_mode": "Remote",
-      "found_at": "2026-12-21T19:05:47.404292+00:00"
+      "found_at": "2026-12-22T01:30:36.893683+00:00"
     },
     {
-      "id": "4504054061",
-      "title": "Cyber Tech Operations - Professional",
-      "company": "Fiserv",
-      "location": "Ghaziabad, Uttar Pradesh, India",
-      "posted": "2 hours ago",
-      "posted_date": "2026-12-21",
-      "url": "https://www.linkedin.com/jobs/view/4504054061/",
-      "hours_ago": 2,
-      "applicants": "Be among the first 25 applicants",
-      "seniority": "Not Applicable",
-      "description": "Calling all innovators – find your future at Fiserv. We’re Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations, merchants, and consumers to one another millions of times a day – quickly, reliably, and securely. Any time you swipe your credit card, pay through a mobile app, or withdraw money from the bank, we’re involved. If you want to make an impact on a global scale, come make a difference at Fiserv. Job Title Cyber Tech Operations - Professional About your role:As a Cyber Tech Operations - Professional I, you will play a pivotal role in safeguarding Fiserv’s information systems. Acting as part of our dedicated cybersecurity team, your work will involve monitoring, analyzing, and addressing security threats, as well as developing prevention strategies to maintain our clients' trust in our digital products. You will also work on various aspects of cybersecurity operations, collaborating with cross-functional teams to ensure the robustness of our security measures. What you'll do: Develop and implement cybersecurity measures to protect the organization’s information systems. Oversee lifecycle management of cybersecurity platforms, including patching, vulnerability remediation, configuration management, and upgrades. Monitor networks for security breaches and respond to incidents. Collaborate with IT department to enhance security protocols and solutions. Conduct vulnerability and penetration testing to identify potential risks. Create and deliver reports on cybersecurity status and suggest improvements. Train staff on security best practices and awareness. Responsibilities listed are not intended to be all-inclusive and may be modified as necessary. Experience you'll need to have: 3+ years of experience in network security 1+ year(s) of experience in cybersecurity analysis 1+ year(s) of experience in threat detection and response 1+ year(s) of experience in security protocol implementation 1+ year(s) of experience with ticketing processes, workflows, and cross-department collaboration within cloud and hybrid infrastructure environments 1+ year(s) of experience with ITIL and service management frameworks 3+ years of an equivalent combination of educational background, related experience, and/or military experience Experience that would be great to have: Experience in the financial services industry CISA, CISM, CISSP, CCSP, or similar certifications Thank You For Considering Employment With Fiserv. Please Apply using your legal name Complete the step-by-step profile and attach your resume (either is acceptable, both are preferable). Our Commitment To Diversity And Inclusion Fiserv is proud to be an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, gender, gender identity, sexual orientation, age, disability, protected veteran status, or an",
-      "emails": [],
-      "work_mode": "Hybrid",
-      "found_at": "2026-12-21T19:05:47.404292+00:00"
-    },
-    {
-      "id": "4504026464",
-      "title": "PKI Engineer – AD CS / Yubikey / IAM | JR 1512892 / 1512889",
-      "company": "Spydra",
-      "location": "Bengaluru, Karnataka, India",
+      "id": "4504080209",
+      "title": "Penetration Tester",
+      "company": "Rezliant Inc",
+      "location": "National Capital Region, Philippines",
       "posted": "3 hours ago",
       "posted_date": "2026-12-21",
-      "url": "https://www.linkedin.com/jobs/view/4504026464/",
+      "url": "https://www.linkedin.com/jobs/view/4504080209/",
       "hours_ago": 3,
       "applicants": "Be among the first 25 applicants",
       "seniority": "Entry level",
-      "description": "🔐 We're hiring: PKI Engineers – AD CS / Yubikey / IAM (2 positions) A leading IT services needs PKI Engineers to design, run and support its enterprise PKI and digital-certificate lifecycle. The PKI must stay secure, scalable and highly available, and support certificate-based authentication across applications, servers, network devices and cloud platforms. 📍 Location: Pan India 🧑‍💻 Experience: 3–5 years (JR 1512892) and 5–7 years (JR 1512889) 📄 Contract: 12 months ⏱️ Joining: Immediate joiners only. All selected candidates go through digital background verification. 🔹 PKI infrastructure • Design, deploy and maintain enterprise PKI on Microsoft AD CS • Manage Root, Intermediate and Issuing CAs • Configure certificate templates, enrollment policies and auto-enrollment • Manage CRL, OCSP and AIA; handle CA renewals, key rotation, backup, restore and DR 🔹 Certificate lifecycle • Handle the end-to-end lifecycle: request, issuance, renewal, replacement, revocation, expiry monitoring, inventory and discovery • Manage SSL/TLS certificates for applications, web servers, APIs and network devices • Troubleshoot certificate validation, chain-of-trust and authentication issues 🔹 Keys and Yubikey • Administer Yubikey for protecting cryptographic keys • Handle key generation, storage, rotation, backup and recovery (RSA, ECC, SHA-2) • Protect CA private keys and cryptographic material 🔹 Security and compliance • Apply PKI controls in line with NIST, ISO/IEC 27001, RFC 5280 (X.509) and CA/Browser Forum requirements • Run PKI health checks, support audits and remediation, and enforce RBAC and segregation of duties for CA admins • Maintain architecture documents, SOPs and runbooks 🔹 Incidents and automation • Provide L2/L3 support for expiry or renewal failures, trust-chain issues, CRL/OCSP failures, auto-enrollment issues, TLS handshake failures and CA availability; write RCAs • Work within ITIL change, incident and problem management • Automate discovery, issuance, renewal and monitoring with PowerShell and Python (ACME, SCEP); integrate with CLM platforms; support crypto-agility initiatives ✅ Mandatory • At least 4 years of hands-on PKI administration (within 5+ years of IT infrastructure / cybersecurity for the senior position) • Strong Microsoft AD CS administration in an enterprise environment • Hands-on management of Root, Intermediate and Issuing CAs • Solid X.509, SSL/TLS, certificate chains, CRL and OCSP knowledge • Certificate templates, Group Policy and auto-enrollment • PowerShell scripting for PKI automation • Production PKI support (L2/L3) • Cryptographic key management and Yubikey integration 📩 Apply: Email your CV to saurav@spydra.app Subject: JR 1512892 | Name | Total Exp | Relevant Exp | Notice Period | Location #PKI #ADCS #Yubikey #IAM #CertificateManagement #CyberSecurity #PowerShell #ImmediateJoiner #Hiring",
-      "emails": [
-        "saurav@spydra.app"
-      ],
+      "description": "Company: Rezliant Inc Location: Nigeria About Rezliant Inc Rezliant Inc is a security product and services company helping organizations uncover vulnerabilities and deliver practical remediation across modern applications, APIs, networks, and AI applications and MCP workflows. About the Role You will run authorized penetration tests across web applications, APIs, web servers, networks, AI applications, and MCP integrations, deliver clear reports with practical remediation, and walk stakeholders through key findings. Today's core engagements center on web application, API, and network testing, while AI application and MCP security testing is an immediate-term growth area ramping into 2027. Because of that, we are looking for strong web/API offensive fundamentals paired with immediate-term readiness to assess AI applications, agent workflows, and MCP (Model Context Protocol) servers, clients, and tool integrations. What We Are Looking For 5+ years of hands-on penetration testing or offensive security experience Strong web application and API testing skills, with the ability to quickly apply auth, input, and access-control testing skills to AI applications and MCP attack surfaces Immediate readiness to learn and execute AI application and MCP security assessments alongside core web and API engagements Clear spoken and written English for client-ready reporting and live stakeholder calls Reliable internet, a quiet workspace, and consistent availability during US Pacific hours for scheduled calls, scoping, and timely coordination High ownership and steady communication in a remote, async-supported workflow Preferred Qualifications Hands-on offensive testing of AI applications, agents, RAG pipelines, or MCP servers and clients (including labs, research, or client work) Regulated-sector testing experience (financial services, healthcare, or enterprise SaaS) and familiarity with frameworks such as PCI DSS, HIPAA, FFIEC, GLBA, ISO 27001, or SOC 2. Security consulting or client-facing assessment experience Certifications such as OSCP, OSCE, or CEH, plus cloud experience (AWS, Azure, GCP) How to Apply Send your resume and a short summary of your testing background (including API testing, any AI application, agent, or MCP testing or research, regulated-sector work, and certifications) via LinkedIn. Include one concrete API, web, AI application, or MCP finding you have reproduced or reported, how you validated it, and the remediation you recommended, without sharing confidential client details. Shortlisted candidates will complete technical interviews and a practical or report-writing exercise. Rezliant Inc is an equal opportunity employer and welcomes applicants from all backgrounds.",
+      "emails": [],
       "work_mode": "On-site / not stated",
-      "found_at": "2026-12-21T19:05:47.404292+00:00"
+      "found_at": "2026-12-22T01:30:36.893683+00:00"
     }
   ]
 }
