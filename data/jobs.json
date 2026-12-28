@@ -1,5 +1,38 @@
 {
-  "generated_at": "2026-12-27T20:46:17.386074+00:00",
-  "count": 0,
-  "jobs": []
+  "generated_at": "2026-12-28T01:15:44.570383+00:00",
+  "count": 2,
+  "jobs": [
+    {
+      "id": "4505534602",
+      "title": "QA Analyst Intern (AI Security Products)",
+      "company": "OneSpotAI",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "43 minutes ago",
+      "posted_date": "2026-12-28",
+      "url": "https://www.linkedin.com/jobs/view/4505534602/",
+      "hours_ago": 0,
+      "applicants": "Be among the first 25 applicants",
+      "seniority": "Internship",
+      "description": "OneSpotAI builds security infrastructure for AI. Healthcare, finance, and logistics teams rely on our products to find weaknesses in their AI agents, so our own software has to be accurate, stable, and trustworthy. The Role A security product that misses a real issue, or flags a fake one, loses trust fast. You will be the person who makes sure that does not happen. You will test our AI security tools before every release, check that findings are correct, and build the test suites that keep quality high as we grow. You will work directly with the founding team. What You Will Do Write and run test plans for new features across our AI security products Verify scanner findings: confirm real issues, flag false positives, and spot gaps Build a library of test scenarios and sample AI agents to check detection accuracy Automate regression tests that run on every release Report bugs with clear reproduction steps, severity, and expected behavior Track quality metrics such as detection accuracy and bug trends Work with engineers to confirm each fix before it ships What You Bring Experience writing test cases and bug reports, even from personal or academic projects Python or JavaScript skills for test automation Familiarity with APIs and tools like Postman, pytest, or Playwright Basic understanding of LLM apps or AI agents is a plus A detail-first mindset and patience for edge cases Work we can review: GitHub projects, test suites, or bug write-ups What You Get Fully remote with flexible hours Stipend at the top of the market for this role Direct work with the founding team Ownership of quality for real production products",
+      "emails": [],
+      "work_mode": "Remote",
+      "found_at": "2026-12-28T01:15:44.570383+00:00"
+    },
+    {
+      "id": "4504755139",
+      "title": "Ethical Hacker – Mobile Security Specialist",
+      "company": "PepaMedia",
+      "location": "India",
+      "posted": "3 hours ago",
+      "posted_date": "2026-12-27",
+      "url": "https://www.linkedin.com/jobs/view/4504755139/",
+      "hours_ago": 3,
+      "applicants": "Be among the first 25 applicants",
+      "seniority": "Entry level",
+      "description": "Job Title: Ethical Hacker – Mobile Security Specialist Experience: 2–5 Years Employment Type: Full-Time Department: Cybersecurity / Information Security Job Summary We are looking for a skilled Ethical Hacker specializing in mobile security, Android and iOS penetration testing, digital forensics, and vulnerability assessment. The candidate should be capable of identifying mobile security vulnerabilities and conducting authorized security assessments to evaluate device and application security. Key Responsibilities Perform authorized Android and iOS security assessments. Identify vulnerabilities in mobile operating systems and applications. Conduct mobile application penetration testing. Analyze mobile device security configurations. Perform authorized digital forensic investigations. Assess application data storage and information leakage. Identify security weaknesses in authentication and encryption. Prepare detailed security assessment and vulnerability reports. Recommend security improvements and preventive measures. Conduct security audits and vulnerability assessments. Required Skills Strong knowledge of Android and iOS security. Expertise in mobile application penetration testing. Knowledge of OWASP Mobile Application Security. Experience with Burp Suite, MobSF, Frida and JADX. Understanding of network security and encryption. Knowledge of digital forensics. Familiarity with Linux and cybersecurity tools. Understanding of data privacy and legal compliance. Qualifications Bachelor's degree in Computer Science, IT or Cybersecurity (preferred). CEH, OSCP, Security+ or equivalent certifications preferred. Practical experience in ethical hacking and mobile security. Important Requirement All security testing, device access, data recovery and forensic investigations must be performed with explicit authorization from the device owner or appropriate legal authority.",
+      "emails": [],
+      "work_mode": "Remote",
+      "found_at": "2026-12-28T01:15:44.570383+00:00"
+    }
+  ]
 }
