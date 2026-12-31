@@ -1,22 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:08:16.144512+00:00",
-  "count": 1,
-  "jobs": [
-    {
-      "id": "4507591221",
-      "title": "Consultant - Cybersecurity Engineer",
-      "company": "Flexing It®",
-      "location": "Mumbai Metropolitan Region",
-      "posted": "46 minutes ago",
-      "posted_date": "2026-12-31",
-      "url": "https://www.linkedin.com/jobs/view/4507591221/",
-      "hours_ago": 0,
-      "applicants": "Be among the first 25 applicants",
-      "seniority": "Entry level",
-      "description": "Assignment Details Our client, India's leading Entrepreneur focused Financial Services Firm is looking to engage with a Cybersecurity Engineer, who has hands-on experience in threat hunting, cloud security, vulnerability management and security operations. Key Responsibilities: Threat Hunting * Plan and run hypothesis-driven and intelligence-led hunts across endpoint, identity, network, email and cloud telemetry, mapped to MITRE ATT&CK. * Hunt for credential abuse, lateral movement, persistence and data-exfiltration patterns, with particular focus on Active Directory and cloud identity. * Convert hunt findings into durable detections. Cloud Security and CNAPP * Own day-to-day operation of the CNAPP platform (CSPM, CWPP, IaC and container scanning). * Triage and drive remediation of misconfigurations, excessive permissions, exposed secrets and vulnerable workloads with cloud and DevOps owners. * Define cloud guardrails and baselines (CIS, AWS Foundational Security Best Practices). * Support cloud incident response, including access-key compromise, IAM abuse and anomalous API activity. Cloud Security and CNAPP * Run the Continuous Threat Exposure Management cycle end to end: scoping, discovery, prioritisation, validation and mobilisation. * Operate external attack-surface management to keep an accurate inventory of internet-facing assets, shadow IT, typosquat domains and exposed services. * Use continuous automated red teaming (CART) and BAS tools to test prevention and detection controls (email, web, endpoint, network, DLP) against current TTPs. Deception (Decoy) Technology * Design, deploy and maintain decoys, honeytokens, honey credentials and breadcrumbs across AD, endpoints, servers and cloud. * Integrate deception alerts with the SIEM and SOC playbooks. * Periodically refresh the deception landscape so it remains credible against the current environment. SOC and SIEM Use-Case Engineering * Act as the in-house technical counterpart to the MSSP: review alert quality, escalation accuracy and SLA adherence. * Build, tune and retire SIEM use cases; reduce false positives; and maintain a use-case library mapped to MITRE ATT&CK with coverage metrics. * Support correlation rules, enrichment and SOAR playbooks for priority scenarios (identity compromise, ransomware precursors, cloud misuse, data exfiltration). Security Technology Operations * Review and tune policies on WAF, ZTNA/VPN and EDR/XDR platforms. * Validate that these controls perform as intended through BAS and red-team results, and raise configuration changes with platform owners. Skills Required 4–6 years in security operations, offensive security or cloud security, ideally in BFSI or another regulated sector. Demonstrable hands-on threat hunting using query languages such as KQL, SPL or equivalent. Working knowledge of cloud security services and IAM. Experience operating at least two of: CNAPP, ASM/CTEM, BAS/CART or deception platforms. Exposure to security technologies such as Firewall",
-      "emails": [],
-      "work_mode": "On-site / not stated",
-      "found_at": "2026-12-31T11:08:16.144512+00:00"
-    }
-  ]
+  "generated_at": "2026-12-31T18:50:51.179152+00:00",
+  "count": 0,
+  "jobs": []
 }
